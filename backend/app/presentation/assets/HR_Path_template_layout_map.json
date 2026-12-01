@@ -1,0 +1,25 @@
+{
+  "template": "Use_cases_IA_Advise.potx",
+  "canvas_inches": {"width": 10.0, "height": 5.625},
+  "theme": {
+    "fonts": {"headings": "Urbanist Black", "body": "Urbanist Medium"},
+    "colors": {"dk2_navy": "141A3A", "accent1": "4609BB", "accent2": "8E18D1", "accent3": "B63EBD", "accent4": "154BC0", "accent5": "2486E5", "accent6": "33B8F3", "light_tint": "F2F0FA"}
+  },
+  "content_area": {"top_min_inches": 1.95, "bottom_max_inches": 5.2, "left_inches": 0.5, "right_inches": 9.6, "note": "Les layouts de contenu placent le titre a y=1.11 (0.67 de haut) : ne rien dessiner au-dessus de 1.95."},
+  "layouts": {
+    "couverture": {"index": 7, "name": "Cover_8", "title_idx": 0, "subtitle_idx": 11, "alternatives": [0, 1, 2, 3, 4, 5, 6], "title_size_pt": 34},
+    "synthese_kpi": {"index": 27, "name": "Presentation 1", "title_idx": 0, "kpi": [[11, 12], [14, 15], [17, 18], [20, 21]], "message_idx": 23, "sub_message_idx": 24, "kpi_size_pt": 26},
+    "deux_colonnes": {"index": 55, "name": "Title information 2 box", "title_idx": 0, "columns": [[11, 12], [13, 14]]},
+    "trois_boites": {"index": 35, "name": "3 box 2", "title_idx": 0, "subtitle_idx": 20, "boxes": [[21, 25], [22, 26], [23, 27]]},
+    "huit_boites": {"index": 41, "name": "8 box", "title_idx": 0, "subtitle_idx": 20, "boxes": [[21, 25], [26, 27], [28, 29], [36, 37], [30, 31], [32, 33], [34, 35], [38, 39]]},
+    "quatre_boites": {"index": 57, "name": "Title information 4 box", "title_idx": 0, "boxes": [[11, 12], [13, 14], [15, 16], [17, 18]]},
+    "cinq_boites": {"index": 38, "name": "5 box 1", "title_idx": 0, "subtitle_idx": 20, "boxes": [[21, 22], [23, 24], [25, 26], [27, 28], [29, 30]]},
+    "six_boites": {"index": 40, "name": "6 box", "title_idx": 0, "subtitle_idx": 20, "boxes": [[21, 25], [26, 27], [28, 29], [30, 31], [32, 33], [34, 35]]},
+    "tableau": {"index": 29, "name": "Table", "title_idx": 0, "table_placeholder_idx": 10, "header_fill": "accent1", "zebra_fill": "F2F0FA"},
+    "titre_seul_schemas": {"index": 54, "name": "Title information", "title_idx": 0, "usage": "processus (chevrons), integrations (hub), risques (matrice 3x3), planning (frise)"},
+    "contenu_simple": {"index": 53, "name": "Information", "title_idx": 0, "subtitle_idx": 11, "body_idx": 19},
+    "texte_et_photo": {"index": 43, "name": "Information & Photo", "title_idx": 0, "subtitle_idx": 11, "body_idx": 12, "picture_idx": 13},
+    "merci": {"index": 61, "name": "Thank you 2", "title_idx": 0, "contacts": [[11, 12], [13, 14], [15, 16]]}
+  },
+  "densite": {"puces_max": 7, "caracteres_par_puce_max": 140, "lignes_tableau_max": 8, "titre_max": 60, "police_min_pt": 8}
+}
