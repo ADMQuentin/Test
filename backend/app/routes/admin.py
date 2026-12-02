@@ -14,7 +14,7 @@ router = APIRouter(prefix="/api/admin", tags=["admin"])
 
 @router.delete("/reset")
 async def reset_all():
-    """Purge toutes les données : tables SQLite + fichiers uploadés.
+    """Purge toutes les données : collections MongoDB + fichiers uploadés.
 
     Cette action est irréversible. Elle supprime :
     - Tous les documents (table documents)

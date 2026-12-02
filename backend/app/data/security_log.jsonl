@@ -1,4 +1,0 @@
-{"at": "2026-10-24T18:32:31", "profile": "Sophie · Gestionnaire paie", "level": "public", "types": [], "model": "Understand AI", "internal": true}
-{"at": "2026-10-26T03:37:56", "profile": "Thomas · Consultant SIRH", "level": "confidentiel", "types": ["Nom de client", "Information commerciale ou projet"], "model": "Understand AI", "internal": true}
-{"at": "2026-10-26T05:29:44", "profile": "Thomas · Consultant SIRH", "level": "public", "types": [], "model": "Claude Sonnet 5.5", "internal": false}
-{"at": "2026-10-26T05:30:23", "profile": "Thomas · Consultant SIRH", "level": "sensible", "types": ["Date de naissance"], "model": "Understand AI", "internal": true}

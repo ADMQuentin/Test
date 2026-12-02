@@ -33,7 +33,7 @@ async def lifespan(app: FastAPI):
     app.state.mongo = client
     app.state.db = client[settings.mongo_db]
 
-    # SQLite — application data (documents, fields, actions, exports)
+    # Application data (documents, fields, actions, exports) — same Mongo database
     init_db()
     from app import demo
 
