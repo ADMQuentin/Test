@@ -1,0 +1,8091 @@
+{
+ "version": 1,
+ "exported_at": "2026-10-23T14:37:05.798778Z",
+ "threshold": 0.9,
+ "box": [
+  "AAT_002.jpg",
+  "AAT_003.jpg",
+  "AAT_004.jpg",
+  "AAT_005.jpg",
+  "AAT_010.jpg",
+  "AAT_040.jpg"
+ ],
+ "documents": [
+  {
+   "filename": "AAT_020.jpg",
+   "order": 0,
+   "mode_saisie": "manuscrit",
+   "doc_status": "a_verifier",
+   "auto_status": "a_verifier",
+   "doc_status_reason": "NIR corrigé proposé : 1 64 03 31 957 942 32 (chiffre 5 lu 8, probablement 3)",
+   "min_confidence": 0.95,
+   "read_seconds": 26.5,
+   "fields": [
+    {
+     "name": "accident_tiers",
+     "value": "non",
+     "raw": "",
+     "confidence": 1.0,
+     "bbox": null
+    },
+    {
+     "name": "date_debut",
+     "value": "2026-07-13",
+     "raw": "13/07/2026",
+     "confidence": 1.0,
+     "bbox": [
+      0.18,
+      0.3,
+      0.16,
+      0.02
+     ]
+    },
+    {
+     "name": "date_fin",
+     "value": "2026-08-02",
+     "raw": "02/08/2026",
+     "confidence": 1.0,
+     "bbox": [
+      0.42,
+      0.29,
+      0.16,
+      0.02
+     ]
+    },
+    {
+     "name": "date_prescription",
+     "value": "2026-07-13",
+     "raw": "13/07/2026",
+     "confidence": 1.0,
+     "bbox": [
+      0.16,
+      0.27,
+      0.15,
+      0.02
+     ]
+    },
+    {
+     "name": "employeur",
+     "value": "BOULANGERIE DU MIDI",
+     "raw": "BOULANGERIE DU MIDI 12 rue de la Loge, 34000 Montpellier",
+     "confidence": 0.95,
+     "bbox": [
+      0.1,
+      0.2,
+      0.85,
+      0.015
+     ]
+    },
+    {
+     "name": "medecin",
+     "value": "Dr Karim BENALI",
+     "raw": "Dr Karim BENALI\nMédecine générale\n41 rue Solférino, 59000 Lille",
+     "confidence": 1.0,
+     "bbox": [
+      0.07,
+      0.52,
+      0.2,
+      0.01
+     ]
+    },
+    {
+     "name": "medecin_rpps",
+     "value": "10724004991",
+     "raw": "RPPS 10724004991",
+     "confidence": 1.0,
+     "bbox": [
+      0.07,
+      0.57,
+      0.15,
+      0.01
+     ]
+    },
+    {
+     "name": "mode_saisie",
+     "value": "manuscrit",
+     "raw": "Prénom, dates et adresse employeur manuscrits",
+     "confidence": 1.0,
+     "bbox": null
+    },
+    {
+     "name": "nir",
+     "value": "164083195794232",
+     "raw": "164083195794232",
+     "confidence": 1.0,
+     "bbox": [
+      0.15,
+      0.17,
+      0.33,
+      0.02
+     ]
+    },
+    {
+     "name": "nom",
+     "value": "BLANC",
+     "raw": "BLANC",
+     "confidence": 1.0,
+     "bbox": [
+      0.09,
+      0.13,
+      0.12,
+      0.015
+     ]
+    },
+    {
+     "name": "prenom",
+     "value": "MAËL",
+     "raw": "MAËL",
+     "confidence": 0.95,
+     "bbox": [
+      0.4,
+      0.13,
+      0.09,
+      0.015
+     ]
+    },
+    {
+     "name": "signature_medecin",
+     "value": "oui",
+     "raw": "Signature présente",
+     "confidence": 1.0,
+     "bbox": [
+      0.17,
+      0.56,
+      0.2,
+      0.04
+     ]
+    },
+    {
+     "name": "sorties",
+     "value": "non_autorisees",
+     "raw": "non autorisées",
+     "confidence": 1.0,
+     "bbox": null
+    },
+    {
+     "name": "sorties_sans_restriction_a_partir",
+     "value": null,
+     "raw": null,
+     "confidence": 1.0,
+     "bbox": null
+    },
+    {
+     "name": "temps_partiel_therapeutique",
+     "value": "non",
+     "raw": "",
+     "confidence": 1.0,
+     "bbox": null
+    },
+    {
+     "name": "type_avis",
+     "value": "initial",
+     "raw": "Initial",
+     "confidence": 1.0,
+     "bbox": [
+      0.25,
+      0.12,
+      0.16,
+      0.01
+     ]
+    }
+   ]
+  },
+  {
+   "filename": "AAT_039.jpg",
+   "order": 1,
+   "mode_saisie": "imprime",
+   "doc_status": "valide",
+   "auto_status": "valide",
+   "doc_status_reason": "",
+   "min_confidence": 0.95,
+   "read_seconds": 26.5,
+   "fields": [
+    {
+     "name": "accident_tiers",
+     "value": "non",
+     "raw": null,
+     "confidence": 0.95,
+     "bbox": null
+    },
+    {
+     "name": "date_debut",
+     "value": "2026-06-25",
+     "raw": "25/06/2026",
+     "confidence": 1.0,
+     "bbox": [
+      0.43,
+      0.307,
+      0.2,
+      0.03
+     ]
+    },
+    {
+     "name": "date_fin",
+     "value": "2026-07-10",
+     "raw": "10/07/2026",
+     "confidence": 1.0,
+     "bbox": [
+      0.41,
+      0.696,
+      0.18,
+      0.04
+     ]
+    },
+    {
+     "name": "date_prescription",
+     "value": "2026-06-25",
+     "raw": "25/06/2026",
+     "confidence": 1.0,
+     "bbox": [
+      0.43,
+      0.295,
+      0.16,
+      0.03
+     ]
+    },
+    {
+     "name": "employeur",
+     "value": "ATELIERS LEBRUN",
+     "raw": "ATELIERS LEBRUN",
+     "confidence": 1.0,
+     "bbox": [
+      0.28,
+      0.223,
+      0.42,
+      0.015
+     ]
+    },
+    {
+     "name": "medecin",
+     "value": "Dr Marc VIDAL",
+     "raw": "Dr Marc VIDAL",
+     "confidence": 1.0,
+     "bbox": [
+      0.13,
+      0.482,
+      0.18,
+      0.03
+     ]
+    },
+    {
+     "name": "medecin_rpps",
+     "value": "10975523149",
+     "raw": "10975523149",
+     "confidence": 1.0,
+     "bbox": [
+      0.13,
+      0.815,
+      0.13,
+      0.02
+     ]
+    },
+    {
+     "name": "mode_saisie",
+     "value": "imprime",
+     "raw": "Saisie numérique",
+     "confidence": 1.0,
+     "bbox": null
+    },
+    {
+     "name": "nir",
+     "value": "266056925710170",
+     "raw": "266056925710170",
+     "confidence": 1.0,
+     "bbox": [
+      0.22,
+      0.583,
+      0.74,
+      0.04
+     ]
+    },
+    {
+     "name": "nom",
+     "value": "MORIN",
+     "raw": "MORIN",
+     "confidence": 1.0,
+     "bbox": [
+      0.263,
+      0.515,
+      0.37,
+      0.025
+     ]
+    },
+    {
+     "name": "prenom",
+     "value": "CAMILLE",
+     "raw": "CAMILLE",
+     "confidence": 1.0,
+     "bbox": [
+      0.18,
+      0.615,
+      0.4,
+      0.03
+     ]
+    },
+    {
+     "name": "signature_medecin",
+     "value": "oui",
+     "raw": "Signature manuscrite présente",
+     "confidence": 1.0,
+     "bbox": [
+      0.39,
+      0.592,
+      0.18,
+      0.055
+     ]
+    },
+    {
+     "name": "sorties",
+     "value": "autorisees",
+     "raw": "autorisées",
+     "confidence": 1.0,
+     "bbox": [
+      0.27,
+      0.347,
+      0.17,
+      0.03
+     ]
+    },
+    {
+     "name": "sorties_sans_restriction_a_partir",
+     "value": null,
+     "raw": null,
+     "confidence": 1.0,
+     "bbox": null
+    },
+    {
+     "name": "temps_partiel_therapeutique",
+     "value": "non",
+     "raw": null,
+     "confidence": 0.95,
+     "bbox": null
+    },
+    {
+     "name": "type_avis",
+     "value": "prolongation",
+     "raw": "Prolongation",
+     "confidence": 1.0,
+     "bbox": [
+      0.606,
+      0.322,
+      0.036,
+      0.025
+     ]
+    }
+   ]
+  },
+  {
+   "filename": "AAT_038.jpg",
+   "order": 2,
+   "mode_saisie": "imprime",
+   "doc_status": "a_verifier",
+   "auto_status": "a_verifier",
+   "doc_status_reason": "NIR à relire : la clé ne correspond pas (confiance 100%)",
+   "min_confidence": 1.0,
+   "read_seconds": 27.5,
+   "fields": [
+    {
+     "name": "accident_tiers",
+     "value": "non",
+     "raw": "(case non cochée)",
+     "confidence": 1.0,
+     "bbox": null
+    },
+    {
+     "name": "date_debut",
+     "value": "2026-07-22",
+     "raw": "22/07/2026",
+     "confidence": 1.0,
+     "bbox": [
+      0.527,
+      0.863,
+      0.471,
+      0.036
+     ]
+    },
+    {
+     "name": "date_fin",
+     "value": "2026-07-24",
+     "raw": "24/07/2026",
+     "confidence": 1.0,
+     "bbox": [
+      0.408,
+      0.368,
+      0.42,
+      0.035
+     ]
+    },
+    {
+     "name": "date_prescription",
+     "value": "2026-07-22",
+     "raw": "22/07/2026",
+     "confidence": 1.0,
+     "bbox": [
+      0.439,
+      0.72,
+      0.493,
+      0.036
+     ]
+    },
+    {
+     "name": "employeur",
+     "value": "TRANSPORTS ROCHE SAS",
+     "raw": "TRANSPORTS ROCHE SAS ZA des Pins, 69800 Saint-Priest",
+     "confidence": 1.0,
+     "bbox": [
+      0.307,
+      0.625,
+      0.693,
+      0.033
+     ]
+    },
+    {
+     "name": "medecin",
+     "value": "Dr Claire FABRE",
+     "raw": "Dr Claire FABRE",
+     "confidence": 1.0,
+     "bbox": [
+      0.566,
+      0.504,
+      0.429,
+      0.028
+     ]
+    },
+    {
+     "name": "medecin_rpps",
+     "value": "10248193466",
+     "raw": "10248193466",
+     "confidence": 1.0,
+     "bbox": [
+      0.744,
+      0.547,
+      0.256,
+      0.03
+     ]
+    },
+    {
+     "name": "mode_saisie",
+     "value": "imprime",
+     "raw": "Caractères imprimés/tracés",
+     "confidence": 1.0,
+     "bbox": null
+    },
+    {
+     "name": "nir",
+     "value": "179011303909017",
+     "raw": "179011303909017",
+     "confidence": 1.0,
+     "bbox": [
+      0.688,
+      0.628,
+      0.312,
+      0.043
+     ]
+    },
+    {
+     "name": "nom",
+     "value": "FONTAINE",
+     "raw": "FONTAINE",
+     "confidence": 1.0,
+     "bbox": [
+      0.704,
+      0.162,
+      0.296,
+      0.031
+     ]
+    },
+    {
+     "name": "prenom",
+     "value": "THÉO",
+     "raw": "THÉO",
+     "confidence": 1.0,
+     "bbox": [
+      0.72,
+      0.676,
+      0.23,
+      0.03
+     ]
+    },
+    {
+     "name": "signature_medecin",
+     "value": "oui",
+     "raw": "Signature manuscrite visible",
+     "confidence": 1.0,
+     "bbox": [
+      0.588,
+      0.897,
+      0.412,
+      0.068
+     ]
+    },
+    {
+     "name": "sorties",
+     "value": "autorisees",
+     "raw": "autorisées (coché)",
+     "confidence": 1.0,
+     "bbox": [
+      0.724,
+      0.387,
+      0.044,
+      0.027
+     ]
+    },
+    {
+     "name": "sorties_sans_restriction_a_partir",
+     "value": null,
+     "raw": null,
+     "confidence": 1.0,
+     "bbox": null
+    },
+    {
+     "name": "temps_partiel_therapeutique",
+     "value": "non",
+     "raw": "(case non cochée)",
+     "confidence": 1.0,
+     "bbox": null
+    },
+    {
+     "name": "type_avis",
+     "value": "initial",
+     "raw": "Initial (coché)",
+     "confidence": 1.0,
+     "bbox": [
+      0.727,
+      0.113,
+      0.046,
+      0.03
+     ]
+    }
+   ]
+  },
+  {
+   "filename": "AAT_028.jpg",
+   "order": 3,
+   "mode_saisie": "imprime",
+   "doc_status": "a_verifier",
+   "auto_status": "a_verifier",
+   "doc_status_reason": "Champ obligatoire illisible : NIR",
+   "min_confidence": 0.1,
+   "read_seconds": 27.5,
+   "fields": [
+    {
+     "name": "accident_tiers",
+     "value": "non",
+     "raw": "Arrêt en rapport avec un accident causé par un tiers",
+     "confidence": 1.0,
+     "bbox": null
+    },
+    {
+     "name": "date_debut",
+     "value": "2026-08-13",
+     "raw": "13/08/2026",
+     "confidence": 1.0,
+     "bbox": [
+      0.4,
+      0.68,
+      0.2,
+      0.04
+     ]
+    },
+    {
+     "name": "date_fin",
+     "value": "2026-08-27",
+     "raw": "27/08/2026",
+     "confidence": 1.0,
+     "bbox": [
+      0.28,
+      0.56,
+      0.2,
+      0.04
+     ]
+    },
+    {
+     "name": "date_prescription",
+     "value": "2026-08-13",
+     "raw": "13/08/2026",
+     "confidence": 1.0,
+     "bbox": [
+      0.23,
+      0.28,
+      0.15,
+      0.04
+     ]
+    },
+    {
+     "name": "employeur",
+     "value": "TRANSPORTS ROCHE SAS ZA des Pins, 69800 Saint-Priest",
+     "raw": "TRANSPORTS ROCHE SAS ZA des Pins, 69800 Saint-Priest",
+     "confidence": 0.99,
+     "bbox": [
+      0.09,
+      0.25,
+      0.5,
+      0.04
+     ]
+    },
+    {
+     "name": "medecin",
+     "value": "Dr Claire FABRE",
+     "raw": "Dr Claire FABRE",
+     "confidence": 1.0,
+     "bbox": [
+      0.07,
+      0.48,
+      0.25,
+      0.04
+     ]
+    },
+    {
+     "name": "medecin_rpps",
+     "value": "10137215107",
+     "raw": "10137215107",
+     "confidence": 1.0,
+     "bbox": [
+      0.09,
+      0.53,
+      0.2,
+      0.04
+     ]
+    },
+    {
+     "name": "mode_saisie",
+     "value": "imprime",
+     "raw": "tous les champs identifiants et dates sont imprimés",
+     "confidence": 1.0,
+     "bbox": null
+    },
+    {
+     "name": "nir",
+     "value": null,
+     "raw": "20214494083321?",
+     "confidence": 0.1,
+     "bbox": [
+      0.12,
+      0.19,
+      0.55,
+      0.04
+     ]
+    },
+    {
+     "name": "nom",
+     "value": "LEFEVRE",
+     "raw": "LEFEVRE",
+     "confidence": 1.0,
+     "bbox": [
+      0.16,
+      0.19,
+      0.25,
+      0.04
+     ]
+    },
+    {
+     "name": "prenom",
+     "value": "HÉLÈNE",
+     "raw": "HÉLÈNE",
+     "confidence": 1.0,
+     "bbox": [
+      0.04,
+      0.43,
+      0.3,
+      0.04
+     ]
+    },
+    {
+     "name": "signature_medecin",
+     "value": "oui",
+     "raw": "signature présente",
+     "confidence": 1.0,
+     "bbox": [
+      0.35,
+      0.68,
+      0.15,
+      0.04
+     ]
+    },
+    {
+     "name": "sorties",
+     "value": "autorisees",
+     "raw": "autorisées",
+     "confidence": 1.0,
+     "bbox": [
+      0.23,
+      0.35,
+      0.15,
+      0.04
+     ]
+    },
+    {
+     "name": "sorties_sans_restriction_a_partir",
+     "value": "2026-08-17",
+     "raw": "17/08/2026",
+     "confidence": 1.0,
+     "bbox": [
+      0.78,
+      0.38,
+      0.15,
+      0.04
+     ]
+    },
+    {
+     "name": "temps_partiel_therapeutique",
+     "value": "non",
+     "raw": "Reprise à temps partiel pour motif thérapeutique.",
+     "confidence": 1.0,
+     "bbox": null
+    },
+    {
+     "name": "type_avis",
+     "value": "prolongation",
+     "raw": "Prolongation",
+     "confidence": 1.0,
+     "bbox": [
+      0.46,
+      0.14,
+      0.17,
+      0.04
+     ]
+    }
+   ]
+  },
+  {
+   "filename": "AAT_006.jpg",
+   "order": 4,
+   "mode_saisie": "imprime",
+   "doc_status": "valide",
+   "auto_status": "valide",
+   "doc_status_reason": "",
+   "min_confidence": 0.95,
+   "read_seconds": 12.4,
+   "fields": [
+    {
+     "name": "accident_tiers",
+     "value": "non",
+     "raw": "Arrêt en rapport avec un accident causé par un tiers",
+     "confidence": 1.0,
+     "bbox": null
+    },
+    {
+     "name": "date_debut",
+     "value": "2026-09-15",
+     "raw": "15/09/2026",
+     "confidence": 0.99,
+     "bbox": [
+      0.3,
+      0.33,
+      0.13,
+      0.02
+     ]
+    },
+    {
+     "name": "date_fin",
+     "value": "2026-09-18",
+     "raw": "18/09/2026",
+     "confidence": 0.95,
+     "bbox": [
+      0.41,
+      0.33,
+      0.09,
+      0.02
+     ]
+    },
+    {
+     "name": "date_prescription",
+     "value": "2026-09-15",
+     "raw": "15/09/2026",
+     "confidence": 1.0,
+     "bbox": [
+      0.18,
+      0.3,
+      0.09,
+      0.02
+     ]
+    },
+    {
+     "name": "employeur",
+     "value": "CLINIQUE DES ACACIAS",
+     "raw": "CLINIQUE DES ACACIAS 4 av Foch 31000 Toulouse",
+     "confidence": 0.99,
+     "bbox": [
+      0.12,
+      0.22,
+      0.63,
+      0.02
+     ]
+    },
+    {
+     "name": "medecin",
+     "value": "Dr Sophie MARCHAND",
+     "raw": "Dr Sophie MARCHAND",
+     "confidence": 1.0,
+     "bbox": [
+      0.06,
+      0.51,
+      0.18,
+      0.02
+     ]
+    },
+    {
+     "name": "medecin_rpps",
+     "value": "10190490631",
+     "raw": "10190490631",
+     "confidence": 1.0,
+     "bbox": [
+      0.11,
+      0.57,
+      0.08,
+      0.02
+     ]
+    },
+    {
+     "name": "mode_saisie",
+     "value": "imprime",
+     "raw": "imprime du volet 3 (préSCRIPTION en ligne)",
+     "confidence": 1.0,
+     "bbox": null
+    },
+    {
+     "name": "nir",
+     "value": "272106979783987",
+     "raw": "272106979783987",
+     "confidence": 0.95,
+     "bbox": [
+      0.18,
+      0.19,
+      0.56,
+      0.05
+     ]
+    },
+    {
+     "name": "nom",
+     "value": "ROBIN",
+     "raw": "ROBIN",
+     "confidence": 1.0,
+     "bbox": [
+      0.23,
+      0.16,
+      0.08,
+      0.02
+     ]
+    },
+    {
+     "name": "prenom",
+     "value": "LÉNA",
+     "raw": "LÉNA",
+     "confidence": 1.0,
+     "bbox": [
+      0.44,
+      0.16,
+      0.08,
+      0.02
+     ]
+    },
+    {
+     "name": "signature_medecin",
+     "value": "oui",
+     "raw": "Signature manuscrite visible",
+     "confidence": 1.0,
+     "bbox": [
+      0.39,
+      0.62,
+      0.12,
+      0.05
+     ]
+    },
+    {
+     "name": "sorties",
+     "value": "non_autorisees",
+     "raw": "non autorisées",
+     "confidence": 1.0,
+     "bbox": null
+    },
+    {
+     "name": "sorties_sans_restriction_a_partir",
+     "value": null,
+     "raw": null,
+     "confidence": 1.0,
+     "bbox": null
+    },
+    {
+     "name": "temps_partiel_therapeutique",
+     "value": "non",
+     "raw": "Reprise à temps partiel pour motif thérapeutique",
+     "confidence": 1.0,
+     "bbox": null
+    },
+    {
+     "name": "type_avis",
+     "value": "initial",
+     "raw": "Initial",
+     "confidence": 1.0,
+     "bbox": [
+      0.13,
+      0.1,
+      0.07,
+      0.03
+     ]
+    }
+   ]
+  },
+  {
+   "filename": "AAT_014.jpg",
+   "order": 5,
+   "mode_saisie": "imprime",
+   "doc_status": "valide",
+   "auto_status": "valide",
+   "doc_status_reason": "",
+   "min_confidence": 0.95,
+   "read_seconds": 13.1,
+   "fields": [
+    {
+     "name": "accident_tiers",
+     "value": "non",
+     "raw": "case non cochée",
+     "confidence": 0.95,
+     "bbox": null
+    },
+    {
+     "name": "date_debut",
+     "value": "2026-08-09",
+     "raw": "09/08/2026",
+     "confidence": 1.0,
+     "bbox": [
+      0.18,
+      0.33,
+      0.1,
+      0.01
+     ]
+    },
+    {
+     "name": "date_fin",
+     "value": "2026-08-30",
+     "raw": "30/08/2026",
+     "confidence": 1.0,
+     "bbox": [
+      0.39,
+      0.32,
+      0.1,
+      0.01
+     ]
+    },
+    {
+     "name": "date_prescription",
+     "value": "2026-08-09",
+     "raw": "09/08/2026",
+     "confidence": 1.0,
+     "bbox": [
+      0.18,
+      0.29,
+      0.1,
+      0.01
+     ]
+    },
+    {
+     "name": "employeur",
+     "value": "CLINIQUE DES ACACIAS",
+     "raw": "CLINIQUE DES ACACIAS 4 av. Foch, 31000 Toulouse",
+     "confidence": 0.95,
+     "bbox": [
+      0.26,
+      0.24,
+      0.41,
+      0.01
+     ]
+    },
+    {
+     "name": "medecin",
+     "value": "Dr Paul ROCHER",
+     "raw": "Dr Paul ROCHER",
+     "confidence": 1.0,
+     "bbox": [
+      0.05,
+      0.53,
+      0.11,
+      0.01
+     ]
+    },
+    {
+     "name": "medecin_rpps",
+     "value": "10573322141",
+     "raw": "10573322141",
+     "confidence": 1.0,
+     "bbox": [
+      0.13,
+      0.56,
+      0.06,
+      0.01
+     ]
+    },
+    {
+     "name": "mode_saisie",
+     "value": "imprime",
+     "raw": "imprimé numériquement",
+     "confidence": 1.0,
+     "bbox": null
+    },
+    {
+     "name": "nir",
+     "value": "189093437231722",
+     "raw": "189093437231722",
+     "confidence": 0.99,
+     "bbox": [
+      0.15,
+      0.19,
+      0.33,
+      0.02
+     ]
+    },
+    {
+     "name": "nom",
+     "value": "MORIN",
+     "raw": "MORIN",
+     "confidence": 1.0,
+     "bbox": [
+      0.1,
+      0.14,
+      0.06,
+      0.01
+     ]
+    },
+    {
+     "name": "prenom",
+     "value": "THÉO",
+     "raw": "THÉO",
+     "confidence": 0.98,
+     "bbox": [
+      0.35,
+      0.14,
+      0.05,
+      0.01
+     ]
+    },
+    {
+     "name": "signature_medecin",
+     "value": "oui",
+     "raw": "signature présente",
+     "confidence": 1.0,
+     "bbox": [
+      0.4,
+      0.61,
+      0.13,
+      0.01
+     ]
+    },
+    {
+     "name": "sorties",
+     "value": "autorisees",
+     "raw": "autorisées",
+     "confidence": 1.0,
+     "bbox": [
+      0.14,
+      0.37,
+      0.02,
+      0.01
+     ]
+    },
+    {
+     "name": "sorties_sans_restriction_a_partir",
+     "value": null,
+     "raw": null,
+     "confidence": 0.95,
+     "bbox": null
+    },
+    {
+     "name": "temps_partiel_therapeutique",
+     "value": "non",
+     "raw": "case non cochée",
+     "confidence": 0.95,
+     "bbox": null
+    },
+    {
+     "name": "type_avis",
+     "value": "initial",
+     "raw": "Initial",
+     "confidence": 1.0,
+     "bbox": [
+      0.27,
+      0.11,
+      0.01,
+      0.01
+     ]
+    }
+   ]
+  },
+  {
+   "filename": "AAT_015.jpg",
+   "order": 6,
+   "mode_saisie": null,
+   "doc_status": "a_verifier",
+   "auto_status": "a_verifier",
+   "doc_status_reason": "Champ obligatoire illisible : Prénom | Champ obligatoire illisible : Date de fin | Champ obligatoire illisible : Type d'avis | Champ obligatoire illisible : Date de début | Champ obligatoire illisible : Nom | Champ obligatoire illisible : Médecin",
+   "min_confidence": 0.05,
+   "read_seconds": 22.7,
+   "fields": [
+    {
+     "name": "accident_tiers",
+     "value": null,
+     "raw": null,
+     "confidence": 0.05,
+     "bbox": null
+    },
+    {
+     "name": "date_debut",
+     "value": null,
+     "raw": null,
+     "confidence": 0.05,
+     "bbox": [
+      0.29,
+      0.33,
+      0.1,
+      0.01
+     ]
+    },
+    {
+     "name": "date_fin",
+     "value": null,
+     "raw": null,
+     "confidence": 0.05,
+     "bbox": [
+      0.57,
+      0.33,
+      0.1,
+      0.01
+     ]
+    },
+    {
+     "name": "date_prescription",
+     "value": null,
+     "raw": null,
+     "confidence": 0.05,
+     "bbox": [
+      0.54,
+      0.83,
+      0.1,
+      0.01
+     ]
+    },
+    {
+     "name": "employeur",
+     "value": null,
+     "raw": null,
+     "confidence": 0.05,
+     "bbox": [
+      0.45,
+      0.72,
+      0.5,
+      0.02
+     ]
+    },
+    {
+     "name": "medecin",
+     "value": null,
+     "raw": null,
+     "confidence": 0.05,
+     "bbox": [
+      0.14,
+      0.54,
+      0.18,
+      0.02
+     ]
+    },
+    {
+     "name": "medecin_rpps",
+     "value": null,
+     "raw": null,
+     "confidence": 0.05,
+     "bbox": [
+      0.13,
+      0.57,
+      0.1,
+      0.01
+     ]
+    },
+    {
+     "name": "mode_saisie",
+     "value": null,
+     "raw": null,
+     "confidence": 0.05,
+     "bbox": null
+    },
+    {
+     "name": "nir",
+     "value": "265071324239672",
+     "raw": "265071324239672",
+     "confidence": 1.0,
+     "bbox": [
+      0.11,
+      0.63,
+      0.55,
+      0.02
+     ]
+    },
+    {
+     "name": "nom",
+     "value": null,
+     "raw": null,
+     "confidence": 0.05,
+     "bbox": [
+      0.38,
+      0.53,
+      0.1,
+      0.01
+     ]
+    },
+    {
+     "name": "prenom",
+     "value": null,
+     "raw": null,
+     "confidence": 0.05,
+     "bbox": [
+      0.17,
+      0.55,
+      0.08,
+      0.01
+     ]
+    },
+    {
+     "name": "signature_medecin",
+     "value": null,
+     "raw": null,
+     "confidence": 0.05,
+     "bbox": [
+      0.13,
+      0.85,
+      0.2,
+      0.03
+     ]
+    },
+    {
+     "name": "sorties",
+     "value": null,
+     "raw": null,
+     "confidence": 0.05,
+     "bbox": null
+    },
+    {
+     "name": "sorties_sans_restriction_a_partir",
+     "value": null,
+     "raw": null,
+     "confidence": 0.05,
+     "bbox": null
+    },
+    {
+     "name": "temps_partiel_therapeutique",
+     "value": null,
+     "raw": null,
+     "confidence": 0.05,
+     "bbox": null
+    },
+    {
+     "name": "type_avis",
+     "value": null,
+     "raw": null,
+     "confidence": 0.05,
+     "bbox": [
+      0.59,
+      0.41,
+      0.04,
+      0.02
+     ]
+    }
+   ]
+  },
+  {
+   "filename": "AAT_036.jpg",
+   "order": 7,
+   "mode_saisie": "imprime",
+   "doc_status": "valide",
+   "auto_status": "valide",
+   "doc_status_reason": "",
+   "min_confidence": 1.0,
+   "read_seconds": 23.5,
+   "fields": [
+    {
+     "name": "accident_tiers",
+     "value": "non",
+     "raw": "☐ Arrêt en rapport avec un accident causé par un tiers",
+     "confidence": 1.0,
+     "bbox": null
+    },
+    {
+     "name": "date_debut",
+     "value": "2026-08-10",
+     "raw": "10/08/2026",
+     "confidence": 1.0,
+     "bbox": [
+      0.13,
+      0.33,
+      0.13,
+      0.01
+     ]
+    },
+    {
+     "name": "date_fin",
+     "value": "2026-08-17",
+     "raw": "17/08/2026",
+     "confidence": 1.0,
+     "bbox": [
+      0.36,
+      0.33,
+      0.12,
+      0.01
+     ]
+    },
+    {
+     "name": "date_prescription",
+     "value": "2026-08-10",
+     "raw": "10/08/2026",
+     "confidence": 1.0,
+     "bbox": [
+      0.13,
+      0.31,
+      0.13,
+      0.01
+     ]
+    },
+    {
+     "name": "employeur",
+     "value": "CABINET ARNAUD & FILS",
+     "raw": "CABINET ARNAUD & FILS",
+     "confidence": 1.0,
+     "bbox": [
+      0.22,
+      0.24,
+      0.45,
+      0.02
+     ]
+    },
+    {
+     "name": "medecin",
+     "value": "Dr Sophie MARCHAND",
+     "raw": "Dr Sophie MARCHAND",
+     "confidence": 1.0,
+     "bbox": [
+      0.07,
+      0.51,
+      0.35,
+      0.02
+     ]
+    },
+    {
+     "name": "medecin_rpps",
+     "value": "10722698485",
+     "raw": "10722698485",
+     "confidence": 1.0,
+     "bbox": [
+      0.17,
+      0.53,
+      0.25,
+      0.01
+     ]
+    },
+    {
+     "name": "mode_saisie",
+     "value": "imprime",
+     "raw": "Nom, prénom et dates sont en caractères d'imprimerie",
+     "confidence": 1.0,
+     "bbox": null
+    },
+    {
+     "name": "nir",
+     "value": "288105928140861",
+     "raw": "288105928140861",
+     "confidence": 1.0,
+     "bbox": [
+      0.18,
+      0.2,
+      0.45,
+      0.03
+     ]
+    },
+    {
+     "name": "nom",
+     "value": "FAURE",
+     "raw": "FAURE",
+     "confidence": 1.0,
+     "bbox": [
+      0.2,
+      0.17,
+      0.18,
+      0.02
+     ]
+    },
+    {
+     "name": "prenom",
+     "value": "MANON",
+     "raw": "MANON",
+     "confidence": 1.0,
+     "bbox": [
+      0.33,
+      0.17,
+      0.18,
+      0.02
+     ]
+    },
+    {
+     "name": "signature_medecin",
+     "value": "oui",
+     "raw": "Signature présente",
+     "confidence": 1.0,
+     "bbox": [
+      0.22,
+      0.6,
+      0.35,
+      0.09
+     ]
+    },
+    {
+     "name": "sorties",
+     "value": "autorisees",
+     "raw": "X autorisées",
+     "confidence": 1.0,
+     "bbox": null
+    },
+    {
+     "name": "sorties_sans_restriction_a_partir",
+     "value": null,
+     "raw": null,
+     "confidence": 1.0,
+     "bbox": null
+    },
+    {
+     "name": "temps_partiel_therapeutique",
+     "value": "non",
+     "raw": "☐ Reprise à temps partiel pour motif thérapeutique",
+     "confidence": 1.0,
+     "bbox": null
+    },
+    {
+     "name": "type_avis",
+     "value": "initial",
+     "raw": "X Initial",
+     "confidence": 1.0,
+     "bbox": [
+      0.2,
+      0.12,
+      0.03,
+      0.02
+     ]
+    }
+   ]
+  },
+  {
+   "filename": "AAT_021.jpg",
+   "order": 8,
+   "mode_saisie": "imprime",
+   "doc_status": "a_verifier",
+   "auto_status": "a_verifier",
+   "doc_status_reason": "Champ obligatoire illisible : NIR | Signature du médecin absente",
+   "min_confidence": 0.05,
+   "read_seconds": 21.4,
+   "fields": [
+    {
+     "name": "accident_tiers",
+     "value": "non",
+     "raw": "[ ] Arrêt en rapport avec un accident causé par un tierc",
+     "confidence": 1.0,
+     "bbox": null
+    },
+    {
+     "name": "date_debut",
+     "value": "2026-07-11",
+     "raw": "11/07/2026",
+     "confidence": 1.0,
+     "bbox": [
+      0.21,
+      0.348,
+      0.12,
+      0.02
+     ]
+    },
+    {
+     "name": "date_fin",
+     "value": "2026-07-25",
+     "raw": "25/07/2026",
+     "confidence": 1.0,
+     "bbox": [
+      0.39,
+      0.348,
+      0.12,
+      0.02
+     ]
+    },
+    {
+     "name": "date_prescription",
+     "value": "2026-07-11",
+     "raw": "11/07/2026",
+     "confidence": 1.0,
+     "bbox": [
+      0.21,
+      0.335,
+      0.12,
+      0.02
+     ]
+    },
+    {
+     "name": "employeur",
+     "value": "SUPER MARCHE DES HALLES",
+     "raw": "SUPER MARCHE DES HALLES 3 place du Marché, 44000 Nantes",
+     "confidence": 1.0,
+     "bbox": [
+      0.21,
+      0.276,
+      0.29,
+      0.02
+     ]
+    },
+    {
+     "name": "medecin",
+     "value": "Dr Claire FABRE",
+     "raw": "Dr Claire FABRE",
+     "confidence": 1.0,
+     "bbox": [
+      0.12,
+      0.428,
+      0.17,
+      0.02
+     ]
+    },
+    {
+     "name": "medecin_rpps",
+     "value": null,
+     "raw": null,
+     "confidence": 0.05,
+     "bbox": [
+      0.17,
+      0.46,
+      0.13,
+      0.019
+     ]
+    },
+    {
+     "name": "mode_saisie",
+     "value": "imprime",
+     "raw": "Nom, Prénom et Dates saisis en numérique",
+     "confidence": 1.0,
+     "bbox": null
+    },
+    {
+     "name": "nir",
+     "value": null,
+     "raw": "27315942430818?",
+     "confidence": 0.1,
+     "bbox": [
+      0.21,
+      0.243,
+      0.24,
+      0.02
+     ]
+    },
+    {
+     "name": "nom",
+     "value": "DAVID",
+     "raw": "DAVID",
+     "confidence": 1.0,
+     "bbox": [
+      0.16,
+      0.265,
+      0.11,
+      0.02
+     ]
+    },
+    {
+     "name": "prenom",
+     "value": "CHLOË",
+     "raw": "CHLOË",
+     "confidence": 1.0,
+     "bbox": [
+      0.36,
+      0.241,
+      0.06,
+      0.02
+     ]
+    },
+    {
+     "name": "signature_medecin",
+     "value": "non",
+     "raw": "absence de signature manuscrite dans le document",
+     "confidence": 1.0,
+     "bbox": [
+      0.4,
+      0.485,
+      0.15,
+      0.03
+     ]
+    },
+    {
+     "name": "sorties",
+     "value": "autorisees",
+     "raw": "autorisées",
+     "confidence": 1.0,
+     "bbox": [
+      0.18,
+      0.362,
+      0.12,
+      0.02
+     ]
+    },
+    {
+     "name": "sorties_sans_restriction_a_partir",
+     "value": "2026-07-13",
+     "raw": "13/07/2026",
+     "confidence": 1.0,
+     "bbox": [
+      0.29,
+      0.376,
+      0.12,
+      0.02
+     ]
+    },
+    {
+     "name": "temps_partiel_therapeutique",
+     "value": "non",
+     "raw": "[ ] Reprise à temps partiel pour motif thérapeutique",
+     "confidence": 1.0,
+     "bbox": null
+    },
+    {
+     "name": "type_avis",
+     "value": "initial",
+     "raw": "Initial",
+     "confidence": 1.0,
+     "bbox": [
+      0.18,
+      0.185,
+      0.11,
+      0.02
+     ]
+    }
+   ]
+  },
+  {
+   "filename": "AAT_042.jpg",
+   "order": 9,
+   "mode_saisie": "imprime",
+   "doc_status": "valide",
+   "auto_status": "valide",
+   "doc_status_reason": "",
+   "min_confidence": 0.98,
+   "read_seconds": 22.7,
+   "fields": [
+    {
+     "name": "accident_tiers",
+     "value": "non",
+     "raw": "☐ Arrêt en rapport avec un accident causé par un tiers",
+     "confidence": 1.0,
+     "bbox": null
+    },
+    {
+     "name": "date_debut",
+     "value": "2026-08-13",
+     "raw": "13 /08 /2026",
+     "confidence": 1.0,
+     "bbox": [
+      0.19,
+      0.273,
+      0.1,
+      0.012
+     ]
+    },
+    {
+     "name": "date_fin",
+     "value": "2026-08-27",
+     "raw": "27 /08 /2026",
+     "confidence": 1.0,
+     "bbox": [
+      0.39,
+      0.273,
+      0.1,
+      0.012
+     ]
+    },
+    {
+     "name": "date_prescription",
+     "value": "2026-08-13",
+     "raw": "13 /08 /2026",
+     "confidence": 1.0,
+     "bbox": [
+      0.2,
+      0.258,
+      0.1,
+      0.012
+     ]
+    },
+    {
+     "name": "employeur",
+     "value": "ATELIERS LEBRUN",
+     "raw": "ATELIERS LEBRUN 88 bd Gambetta, 59000 LILL",
+     "confidence": 0.98,
+     "bbox": [
+      0.21,
+      0.211,
+      0.38,
+      0.015
+     ]
+    },
+    {
+     "name": "medecin",
+     "value": "Dr Karim BENALI",
+     "raw": "Dr Karim BENALI",
+     "confidence": 1.0,
+     "bbox": [
+      0.71,
+      0.75,
+      0.1,
+      0.1
+     ]
+    },
+    {
+     "name": "medecin_rpps",
+     "value": "10887258874",
+     "raw": "10887258874",
+     "confidence": 1.0,
+     "bbox": [
+      0.21,
+      0.374,
+      0.09,
+      0.01
+     ]
+    },
+    {
+     "name": "mode_saisie",
+     "value": "imprime",
+     "raw": "Texte dactylographié ou imprimé dans les champs",
+     "confidence": 1.0,
+     "bbox": null
+    },
+    {
+     "name": "nir",
+     "value": "298064469740743",
+     "raw": "298064469740743",
+     "confidence": 1.0,
+     "bbox": [
+      0.16,
+      0.192,
+      0.4,
+      0.03
+     ]
+    },
+    {
+     "name": "nom",
+     "value": "BLANC",
+     "raw": "BLANC",
+     "confidence": 1.0,
+     "bbox": [
+      0.21,
+      0.17,
+      0.1,
+      0.015
+     ]
+    },
+    {
+     "name": "prenom",
+     "value": "MANON",
+     "raw": "MANON",
+     "confidence": 1.0,
+     "bbox": [
+      0.21,
+      0.182,
+      0.1,
+      0.015
+     ]
+    },
+    {
+     "name": "signature_medecin",
+     "value": "oui",
+     "raw": "[Signature manuscrite visible]",
+     "confidence": 1.0,
+     "bbox": [
+      0.39,
+      0.4,
+      0.17,
+      0.035
+     ]
+    },
+    {
+     "name": "sorties",
+     "value": "non_autorisees",
+     "raw": "X non autorisées",
+     "confidence": 1.0,
+     "bbox": [
+      0.28,
+      0.286,
+      0.03,
+      0.015
+     ]
+    },
+    {
+     "name": "sorties_sans_restriction_a_partir",
+     "value": null,
+     "raw": null,
+     "confidence": 1.0,
+     "bbox": null
+    },
+    {
+     "name": "temps_partiel_therapeutique",
+     "value": "non",
+     "raw": "☐ Reprise à temps partiel pour motif thérapeutique",
+     "confidence": 1.0,
+     "bbox": null
+    },
+    {
+     "name": "type_avis",
+     "value": "initial",
+     "raw": "X Initial",
+     "confidence": 1.0,
+     "bbox": [
+      0.28,
+      0.113,
+      0.03,
+      0.015
+     ]
+    }
+   ]
+  },
+  {
+   "filename": "AAT_050.jpg",
+   "order": 10,
+   "mode_saisie": "imprime",
+   "doc_status": "valide",
+   "auto_status": "valide",
+   "doc_status_reason": "",
+   "min_confidence": 0.95,
+   "read_seconds": 23.1,
+   "fields": [
+    {
+     "name": "accident_tiers",
+     "value": "oui",
+     "raw": "Arrêt en rapport avec un accident causé par un tiers",
+     "confidence": 1.0,
+     "bbox": [
+      0.34,
+      0.43,
+      0.48,
+      0.01
+     ]
+    },
+    {
+     "name": "date_debut",
+     "value": "2026-09-03",
+     "raw": "03/09/2026",
+     "confidence": 1.0,
+     "bbox": [
+      0.23,
+      0.33,
+      0.1,
+      0.01
+     ]
+    },
+    {
+     "name": "date_fin",
+     "value": "2026-09-05",
+     "raw": "05/09/2026",
+     "confidence": 1.0,
+     "bbox": [
+      0.47,
+      0.34,
+      0.1,
+      0.01
+     ]
+    },
+    {
+     "name": "date_prescription",
+     "value": "2026-09-02",
+     "raw": "02/09/2026",
+     "confidence": 1.0,
+     "bbox": [
+      0.2,
+      0.31,
+      0.1,
+      0.01
+     ]
+    },
+    {
+     "name": "employeur",
+     "value": "HOTEL LE BELVEDERE",
+     "raw": "HOTEL LE BELVEDERE 1 promenade du Lac, 74000 Annecy",
+     "confidence": 0.95,
+     "bbox": [
+      0.21,
+      0.25,
+      0.39,
+      0.01
+     ]
+    },
+    {
+     "name": "medecin",
+     "value": "Dr Claire FABRE",
+     "raw": "Dr Claire FABRE",
+     "confidence": 1.0,
+     "bbox": [
+      0.18,
+      0.5,
+      0.15,
+      0.01
+     ]
+    },
+    {
+     "name": "medecin_rpps",
+     "value": "10538338848",
+     "raw": "10538338848",
+     "confidence": 1.0,
+     "bbox": [
+      0.21,
+      0.55,
+      0.12,
+      0.01
+     ]
+    },
+    {
+     "name": "mode_saisie",
+     "value": "imprime",
+     "raw": "",
+     "confidence": 1.0,
+     "bbox": null
+    },
+    {
+     "name": "nir",
+     "value": "183126931346175",
+     "raw": "183126931346175",
+     "confidence": 0.99,
+     "bbox": [
+      0.17,
+      0.22,
+      0.36,
+      0.02
+     ]
+    },
+    {
+     "name": "nom",
+     "value": "VINCENT",
+     "raw": "VINCENT",
+     "confidence": 1.0,
+     "bbox": [
+      0.13,
+      0.18,
+      0.13,
+      0.01
+     ]
+    },
+    {
+     "name": "prenom",
+     "value": "LUCAS",
+     "raw": "LUCAS",
+     "confidence": 1.0,
+     "bbox": [
+      0.4,
+      0.18,
+      0.1,
+      0.01
+     ]
+    },
+    {
+     "name": "signature_medecin",
+     "value": "oui",
+     "raw": "",
+     "confidence": 1.0,
+     "bbox": [
+      0.3,
+      0.57,
+      0.17,
+      0.04
+     ]
+    },
+    {
+     "name": "sorties",
+     "value": "autorisees",
+     "raw": "autorisées",
+     "confidence": 1.0,
+     "bbox": [
+      0.2,
+      0.36,
+      0.16,
+      0.01
+     ]
+    },
+    {
+     "name": "sorties_sans_restriction_a_partir",
+     "value": null,
+     "raw": null,
+     "confidence": 1.0,
+     "bbox": null
+    },
+    {
+     "name": "temps_partiel_therapeutique",
+     "value": "non",
+     "raw": "Reprise à temps partiel pour motif thérapeutique",
+     "confidence": 1.0,
+     "bbox": null
+    },
+    {
+     "name": "type_avis",
+     "value": "initial",
+     "raw": "Initial",
+     "confidence": 1.0,
+     "bbox": [
+      0.16,
+      0.12,
+      0.13,
+      0.01
+     ]
+    }
+   ]
+  },
+  {
+   "filename": "AAT_035.jpg",
+   "order": 11,
+   "mode_saisie": "imprime",
+   "doc_status": "a_verifier",
+   "auto_status": "a_verifier",
+   "doc_status_reason": "Champ obligatoire illisible : NIR",
+   "min_confidence": 0.05,
+   "read_seconds": 24.3,
+   "fields": [
+    {
+     "name": "accident_tiers",
+     "value": "non",
+     "raw": "Arrêt en rapport avec un accident causé par un tier",
+     "confidence": 1.0,
+     "bbox": null
+    },
+    {
+     "name": "date_debut",
+     "value": "2026-08-19",
+     "raw": "19/08/2026",
+     "confidence": 1.0,
+     "bbox": [
+      0.188,
+      0.262,
+      0.102,
+      0.019
+     ]
+    },
+    {
+     "name": "date_fin",
+     "value": "2026-08-29",
+     "raw": "29/08/2026",
+     "confidence": 1.0,
+     "bbox": [
+      0.383,
+      0.263,
+      0.102,
+      0.019
+     ]
+    },
+    {
+     "name": "date_prescription",
+     "value": "2026-08-19",
+     "raw": "19/08/2026",
+     "confidence": 1.0,
+     "bbox": [
+      0.188,
+      0.237,
+      0.102,
+      0.018
+     ]
+    },
+    {
+     "name": "employeur",
+     "value": "SUPER MARCHÉ DES HALLES",
+     "raw": "SUPER MARCHÉ DES HALLES 3 place du Marché, 44000 Nantes",
+     "confidence": 1.0,
+     "bbox": [
+      0.274,
+      0.208,
+      0.29,
+      0.019
+     ]
+    },
+    {
+     "name": "medecin",
+     "value": "Dr Anne LE GALL",
+     "raw": "Dr Anne LE GALL",
+     "confidence": 1.0,
+     "bbox": null
+    },
+    {
+     "name": "medecin_rpps",
+     "value": null,
+     "raw": null,
+     "confidence": 0.05,
+     "bbox": null
+    },
+    {
+     "name": "mode_saisie",
+     "value": "imprime",
+     "raw": "imprimé",
+     "confidence": 1.0,
+     "bbox": null
+    },
+    {
+     "name": "nir",
+     "value": null,
+     "raw": null,
+     "confidence": 0.1,
+     "bbox": [
+      0.172,
+      0.19,
+      0.306,
+      0.02
+     ]
+    },
+    {
+     "name": "nom",
+     "value": "PETIT",
+     "raw": "PETIT",
+     "confidence": 1.0,
+     "bbox": [
+      0.224,
+      0.166,
+      0.07,
+      0.018
+     ]
+    },
+    {
+     "name": "prenom",
+     "value": "ADAM",
+     "raw": "ADAM",
+     "confidence": 1.0,
+     "bbox": [
+      0.363,
+      0.166,
+      0.044,
+      0.019
+     ]
+    },
+    {
+     "name": "signature_medecin",
+     "value": "oui",
+     "raw": "19/08/2026",
+     "confidence": 1.0,
+     "bbox": [
+      0.417,
+      0.446,
+      0.105,
+      0.022
+     ]
+    },
+    {
+     "name": "sorties",
+     "value": "non_autorisees",
+     "raw": "non autorisées",
+     "confidence": 1.0,
+     "bbox": [
+      0.463,
+      0.289,
+      0.025,
+      0.019
+     ]
+    },
+    {
+     "name": "sorties_sans_restriction_a_partir",
+     "value": null,
+     "raw": null,
+     "confidence": 1.0,
+     "bbox": null
+    },
+    {
+     "name": "temps_partiel_therapeutique",
+     "value": "non",
+     "raw": "Reprise à temps partiel pour motifs thérapeutiques",
+     "confidence": 1.0,
+     "bbox": null
+    },
+    {
+     "name": "type_avis",
+     "value": "initial",
+     "raw": "Initial",
+     "confidence": 1.0,
+     "bbox": [
+      0.323,
+      0.112,
+      0.03,
+      0.016
+     ]
+    }
+   ]
+  },
+  {
+   "filename": "AAT_049.jpg",
+   "order": 12,
+   "mode_saisie": "imprime",
+   "doc_status": "valide",
+   "auto_status": "valide",
+   "doc_status_reason": "",
+   "min_confidence": 0.05,
+   "read_seconds": 23.5,
+   "fields": [
+    {
+     "name": "accident_tiers",
+     "value": "non",
+     "raw": "Arrêt en rapport avec un accident causé par un tier",
+     "confidence": 0.95,
+     "bbox": [
+      0.35,
+      0.45,
+      0.04,
+      0.03
+     ]
+    },
+    {
+     "name": "date_debut",
+     "value": "2026-07-11",
+     "raw": "11/07/2026",
+     "confidence": 1.0,
+     "bbox": [
+      0.13,
+      0.35,
+      0.09,
+      0.03
+     ]
+    },
+    {
+     "name": "date_fin",
+     "value": "2026-07-16",
+     "raw": "16/07/2026",
+     "confidence": 1.0,
+     "bbox": [
+      0.41,
+      0.35,
+      0.1,
+      0.03
+     ]
+    },
+    {
+     "name": "date_prescription",
+     "value": "2026-07-11",
+     "raw": "11/07/2026",
+     "confidence": 1.0,
+     "bbox": [
+      0.15,
+      0.32,
+      0.09,
+      0.03
+     ]
+    },
+    {
+     "name": "employeur",
+     "value": "CABINET ARNAUD & FILS",
+     "raw": "CABINET ARNAUD & FILS",
+     "confidence": 0.98,
+     "bbox": [
+      0.1,
+      0.27,
+      0.4,
+      0.03
+     ]
+    },
+    {
+     "name": "medecin",
+     "value": "Dr MARCHIEU",
+     "raw": "Dr NATHALIE MARCHIEU",
+     "confidence": 0.9,
+     "bbox": [
+      0.05,
+      0.52,
+      0.2,
+      0.03
+     ]
+    },
+    {
+     "name": "medecin_rpps",
+     "value": null,
+     "raw": null,
+     "confidence": 0.05,
+     "bbox": [
+      0.13,
+      0.58,
+      0.17,
+      0.03
+     ]
+    },
+    {
+     "name": "mode_saisie",
+     "value": "imprime",
+     "raw": "imprimé",
+     "confidence": 1.0,
+     "bbox": null
+    },
+    {
+     "name": "nir",
+     "value": "298073494479005",
+     "raw": "298073494479005",
+     "confidence": 1.0,
+     "bbox": [
+      0.14,
+      0.23,
+      0.38,
+      0.05
+     ]
+    },
+    {
+     "name": "nom",
+     "value": "DUBOIS",
+     "raw": "DUBOIS",
+     "confidence": 1.0,
+     "bbox": [
+      0.13,
+      0.21,
+      0.13,
+      0.03
+     ]
+    },
+    {
+     "name": "prenom",
+     "value": "ANAIß",
+     "raw": "ANAÏS",
+     "confidence": 1.0,
+     "bbox": [
+      0.34,
+      0.21,
+      0.06,
+      0.03
+     ]
+    },
+    {
+     "name": "signature_medecin",
+     "value": "oui",
+     "raw": "11/07/2026",
+     "confidence": 0.9,
+     "bbox": [
+      0.39,
+      0.6,
+      0.14,
+      0.05
+     ]
+    },
+    {
+     "name": "sorties",
+     "value": "non_autorisees",
+     "raw": "non autorisées",
+     "confidence": 1.0,
+     "bbox": [
+      0.1,
+      0.39,
+      0.06,
+      0.03
+     ]
+    },
+    {
+     "name": "sorties_sans_restriction_a_partir",
+     "value": null,
+     "raw": null,
+     "confidence": 1.0,
+     "bbox": null
+    },
+    {
+     "name": "temps_partiel_therapeutique",
+     "value": "non",
+     "raw": "Reprise à temps partiel pour motifs thérapeutiques",
+     "confidence": 1.0,
+     "bbox": null
+    },
+    {
+     "name": "type_avis",
+     "value": "initial",
+     "raw": "Initial",
+     "confidence": 1.0,
+     "bbox": [
+      0.24,
+      0.17,
+      0.1,
+      0.03
+     ]
+    }
+   ]
+  },
+  {
+   "filename": "AAT_025.jpg",
+   "order": 13,
+   "mode_saisie": "imprime",
+   "doc_status": "valide",
+   "auto_status": "valide",
+   "doc_status_reason": "",
+   "min_confidence": 0.95,
+   "read_seconds": 23.6,
+   "fields": [
+    {
+     "name": "accident_tiers",
+     "value": "non",
+     "raw": "non coché",
+     "confidence": 0.95,
+     "bbox": [
+      0.14,
+      0.4,
+      0.48,
+      0.03
+     ]
+    },
+    {
+     "name": "date_debut",
+     "value": "2026-08-06",
+     "raw": "06/08/2026",
+     "confidence": 0.98,
+     "bbox": [
+      0.37,
+      0.23,
+      0.12,
+      0.04
+     ]
+    },
+    {
+     "name": "date_fin",
+     "value": "2026-08-13",
+     "raw": "13/08/2026",
+     "confidence": 0.98,
+     "bbox": [
+      0.46,
+      0.27,
+      0.12,
+      0.03
+     ]
+    },
+    {
+     "name": "date_prescription",
+     "value": "2026-08-05",
+     "raw": "05/08/2026",
+     "confidence": 0.98,
+     "bbox": [
+      0.35,
+      0.2,
+      0.12,
+      0.03
+     ]
+    },
+    {
+     "name": "employeur",
+     "value": "TRANSPORTS HOCHE SAS",
+     "raw": "TRANSPORTS HOCHE SAS",
+     "confidence": 0.98,
+     "bbox": [
+      0.2,
+      0.14,
+      0.45,
+      0.04
+     ]
+    },
+    {
+     "name": "medecin",
+     "value": "Dr Sophie MARCHAND",
+     "raw": "Dr Sophie MARCHAND",
+     "confidence": 0.98,
+     "bbox": [
+      0.14,
+      0.46,
+      0.2,
+      0.03
+     ]
+    },
+    {
+     "name": "medecin_rpps",
+     "value": "10305152294",
+     "raw": "10305152294",
+     "confidence": 0.98,
+     "bbox": [
+      0.19,
+      0.49,
+      0.12,
+      0.03
+     ]
+    },
+    {
+     "name": "mode_saisie",
+     "value": "imprime",
+     "raw": "prescription en ligne",
+     "confidence": 0.99,
+     "bbox": null
+    },
+    {
+     "name": "nir",
+     "value": "265071324239672",
+     "raw": "265071324239672",
+     "confidence": 0.99,
+     "bbox": [
+      0.18,
+      0.1,
+      0.36,
+      0.04
+     ]
+    },
+    {
+     "name": "nom",
+     "value": "BERNARD",
+     "raw": "BERNARD",
+     "confidence": 0.98,
+     "bbox": [
+      0.2,
+      0.09,
+      0.15,
+      0.03
+     ]
+    },
+    {
+     "name": "prenom",
+     "value": "MANON",
+     "raw": "MANON",
+     "confidence": 0.98,
+     "bbox": [
+      0.3,
+      0.12,
+      0.12,
+      0.03
+     ]
+    },
+    {
+     "name": "signature_medecin",
+     "value": "oui",
+     "raw": "présente",
+     "confidence": 0.98,
+     "bbox": [
+      0.15,
+      0.52,
+      0.15,
+      0.1
+     ]
+    },
+    {
+     "name": "sorties",
+     "value": "autorisees",
+     "raw": "autorisées",
+     "confidence": 0.98,
+     "bbox": [
+      0.17,
+      0.31,
+      0.22,
+      0.03
+     ]
+    },
+    {
+     "name": "sorties_sans_restriction_a_partir",
+     "value": null,
+     "raw": null,
+     "confidence": 0.99,
+     "bbox": [
+      0.14,
+      0.34,
+      0.5,
+      0.03
+     ]
+    },
+    {
+     "name": "temps_partiel_therapeutique",
+     "value": "non",
+     "raw": "non coché",
+     "confidence": 0.95,
+     "bbox": [
+      0.14,
+      0.36,
+      0.4,
+      0.03
+     ]
+    },
+    {
+     "name": "type_avis",
+     "value": "prolongation",
+     "raw": "Prolongation",
+     "confidence": 0.98,
+     "bbox": [
+      0.38,
+      0.04,
+      0.15,
+      0.03
+     ]
+    }
+   ]
+  },
+  {
+   "filename": "AAT_047.jpg",
+   "order": 14,
+   "mode_saisie": "imprime",
+   "doc_status": "a_verifier",
+   "auto_status": "a_verifier",
+   "doc_status_reason": "Champ obligatoire illisible : NIR",
+   "min_confidence": 0.1,
+   "read_seconds": 21.0,
+   "fields": [
+    {
+     "name": "accident_tiers",
+     "value": "non",
+     "raw": "(case vide) Arrêt en rapport avec un accident causé par un tiers",
+     "confidence": 0.98,
+     "bbox": null
+    },
+    {
+     "name": "date_debut",
+     "value": "2026-06-13",
+     "raw": "13/06/2026",
+     "confidence": 0.98,
+     "bbox": [
+      0.28,
+      0.83,
+      0.05,
+      0.01
+     ]
+    },
+    {
+     "name": "date_fin",
+     "value": "2026-06-27",
+     "raw": "27/06/2026",
+     "confidence": 0.98,
+     "bbox": [
+      0.31,
+      0.05,
+      0.05,
+      0.01
+     ]
+    },
+    {
+     "name": "date_prescription",
+     "value": "2026-06-13",
+     "raw": "13/06/2026",
+     "confidence": 0.98,
+     "bbox": [
+      0.54,
+      0.87,
+      0.05,
+      0.01
+     ]
+    },
+    {
+     "name": "employeur",
+     "value": "CABINET ARNAUD & FILS, 27 rue Paradis, 13006 Marseille",
+     "raw": "CABINET ARNAUD & FILS 27 rue Paradis, 13... 006 Marseille",
+     "confidence": 0.9,
+     "bbox": [
+      0.41,
+      0.75,
+      0.35,
+      0.01
+     ]
+    },
+    {
+     "name": "medecin",
+     "value": "Dr Claire FABRE",
+     "raw": "Dr Claire FABRE",
+     "confidence": 0.98,
+     "bbox": [
+      0.43,
+      0.9,
+      0.05,
+      0.01
+     ]
+    },
+    {
+     "name": "medecin_rpps",
+     "value": "10181022031",
+     "raw": "10181022031",
+     "confidence": 0.98,
+     "bbox": null
+    },
+    {
+     "name": "mode_saisie",
+     "value": "imprime",
+     "raw": "Document édité après prescription en ligne",
+     "confidence": 0.98,
+     "bbox": null
+    },
+    {
+     "name": "nir",
+     "value": null,
+     "raw": null,
+     "confidence": 0.1,
+     "bbox": [
+      0.51,
+      0.72,
+      0.45,
+      0.02
+     ]
+    },
+    {
+     "name": "nom",
+     "value": "ROBIN",
+     "raw": "ROBIN",
+     "confidence": 0.98,
+     "bbox": [
+      0.35,
+      0.63,
+      0.05,
+      0.01
+     ]
+    },
+    {
+     "name": "prenom",
+     "value": "CAMILLE",
+     "raw": "CAMILLE",
+     "confidence": 0.98,
+     "bbox": [
+      0.33,
+      0.66,
+      0.05,
+      0.01
+     ]
+    },
+    {
+     "name": "signature_medecin",
+     "value": "oui",
+     "raw": "[trace de signature manuscrite visible et date 13/06/2026]",
+     "confidence": 0.98,
+     "bbox": [
+      0.45,
+      0.94,
+      0.05,
+      0.05
+     ]
+    },
+    {
+     "name": "sorties",
+     "value": "non_autorisees",
+     "raw": "X non autorisées",
+     "confidence": 0.98,
+     "bbox": [
+      0.64,
+      0.12,
+      0.02,
+      0.01
+     ]
+    },
+    {
+     "name": "sorties_sans_restriction_a_partir",
+     "value": null,
+     "raw": null,
+     "confidence": 1.0,
+     "bbox": null
+    },
+    {
+     "name": "temps_partiel_therapeutique",
+     "value": "non",
+     "raw": "(case vide) Reprise à temps partiel pour motif thérapeutique",
+     "confidence": 0.98,
+     "bbox": null
+    },
+    {
+     "name": "type_avis",
+     "value": "initial",
+     "raw": "X Initial",
+     "confidence": 0.98,
+     "bbox": [
+      0.45,
+      0.51,
+      0.02,
+      0.01
+     ]
+    }
+   ]
+  },
+  {
+   "filename": "AAT_017.jpg",
+   "order": 15,
+   "mode_saisie": "manuscrit",
+   "doc_status": "a_verifier",
+   "auto_status": "a_verifier",
+   "doc_status_reason": "NIR corrigé proposé : 2 98 03 13 404 322 07 (chiffre 10 lu 8, probablement 4)",
+   "min_confidence": 0.3,
+   "read_seconds": 21.1,
+   "fields": [
+    {
+     "name": "accident_tiers",
+     "value": "non",
+     "raw": "",
+     "confidence": 1.0,
+     "bbox": null
+    },
+    {
+     "name": "date_debut",
+     "value": "2026-08-30",
+     "raw": "30 08 2026",
+     "confidence": 0.98,
+     "bbox": [
+      0.41,
+      0.92,
+      0.17,
+      0.02
+     ]
+    },
+    {
+     "name": "date_fin",
+     "value": "2026-09-29",
+     "raw": "29 09 2026",
+     "confidence": 0.98,
+     "bbox": [
+      0.35,
+      0.98,
+      0.14,
+      0.02
+     ]
+    },
+    {
+     "name": "date_prescription",
+     "value": "2026-08-30",
+     "raw": "30 08 2026",
+     "confidence": 0.98,
+     "bbox": [
+      0.34,
+      0.83,
+      0.14,
+      0.02
+     ]
+    },
+    {
+     "name": "employeur",
+     "value": "SUPER MARCHE DES HALLES",
+     "raw": "SUPER MARCHE DES HALLES 3 place du Marché, 44000 Nantes",
+     "confidence": 0.95,
+     "bbox": [
+      0.23,
+      0.72,
+      0.4,
+      0.03
+     ]
+    },
+    {
+     "name": "medecin",
+     "value": "Dr Paul ROCHER",
+     "raw": "Dr Paul ROCHER...",
+     "confidence": 0.9,
+     "bbox": [
+      0.19,
+      0.87,
+      0.18,
+      0.02
+     ]
+    },
+    {
+     "name": "medecin_rpps",
+     "value": null,
+     "raw": "RPPS : ... 39.354",
+     "confidence": 0.3,
+     "bbox": null
+    },
+    {
+     "name": "mode_saisie",
+     "value": "manuscrit",
+     "raw": "Nom et prénom apposés à la main",
+     "confidence": 0.95,
+     "bbox": null
+    },
+    {
+     "name": "nir",
+     "value": "298031340832207",
+     "raw": "298031340832207",
+     "confidence": 0.99,
+     "bbox": [
+      0.22,
+      0.66,
+      0.2,
+      0.03
+     ]
+    },
+    {
+     "name": "nom",
+     "value": "Francis",
+     "raw": "Francis",
+     "confidence": 0.95,
+     "bbox": [
+      0.21,
+      0.53,
+      0.14,
+      0.03
+     ]
+    },
+    {
+     "name": "prenom",
+     "value": "Jade",
+     "raw": "Jade",
+     "confidence": 0.98,
+     "bbox": [
+      0.21,
+      0.63,
+      0.06,
+      0.02
+     ]
+    },
+    {
+     "name": "signature_medecin",
+     "value": "oui",
+     "raw": "signature présente",
+     "confidence": 0.95,
+     "bbox": [
+      0.18,
+      0.93,
+      0.12,
+      0.03
+     ]
+    },
+    {
+     "name": "sorties",
+     "value": "autorisees",
+     "raw": "X autorisées",
+     "confidence": 0.98,
+     "bbox": [
+      0.25,
+      0.99,
+      0.18,
+      0.01
+     ]
+    },
+    {
+     "name": "sorties_sans_restriction_a_partir",
+     "value": null,
+     "raw": null,
+     "confidence": 1.0,
+     "bbox": null
+    },
+    {
+     "name": "temps_partiel_therapeutique",
+     "value": "non",
+     "raw": "",
+     "confidence": 1.0,
+     "bbox": null
+    },
+    {
+     "name": "type_avis",
+     "value": "initial",
+     "raw": "Initial",
+     "confidence": 1.0,
+     "bbox": [
+      0.12,
+      0.12,
+      0.17,
+      0.02
+     ]
+    }
+   ]
+  },
+  {
+   "filename": "AAT_018.jpg",
+   "order": 16,
+   "mode_saisie": "imprime",
+   "doc_status": "valide",
+   "auto_status": "valide",
+   "doc_status_reason": "",
+   "min_confidence": 1.0,
+   "read_seconds": 19.8,
+   "fields": [
+    {
+     "name": "accident_tiers",
+     "value": "non",
+     "raw": "Arrêt en rapport avec un accident causé par un tiers (non coché)",
+     "confidence": 1.0,
+     "bbox": null
+    },
+    {
+     "name": "date_debut",
+     "value": "2026-07-28",
+     "raw": "28/07/2026",
+     "confidence": 1.0,
+     "bbox": [
+      0.22,
+      0.341,
+      0.1,
+      0.01
+     ]
+    },
+    {
+     "name": "date_fin",
+     "value": "2026-08-04",
+     "raw": "04/08/2026",
+     "confidence": 1.0,
+     "bbox": [
+      0.44,
+      0.341,
+      0.1,
+      0.01
+     ]
+    },
+    {
+     "name": "date_prescription",
+     "value": "2026-07-28",
+     "raw": "28/07/2026",
+     "confidence": 1.0,
+     "bbox": [
+      0.22,
+      0.316,
+      0.1,
+      0.01
+     ]
+    },
+    {
+     "name": "employeur",
+     "value": "CABINET ARNAUD & FILS, 27 rue Paradis, 13006 Marseille",
+     "raw": "CABINET ARNAUD & FILS  27 rue Paradis, 13006 Marseille",
+     "confidence": 1.0,
+     "bbox": [
+      0.24,
+      0.25,
+      0.38,
+      0.01
+     ]
+    },
+    {
+     "name": "medecin",
+     "value": "Dr Claire FABRE",
+     "raw": "Dr Claire FABRE",
+     "confidence": 1.0,
+     "bbox": [
+      0.07,
+      0.495,
+      0.15,
+      0.01
+     ]
+    },
+    {
+     "name": "medecin_rpps",
+     "value": "10609835841",
+     "raw": "10609835841",
+     "confidence": 1.0,
+     "bbox": [
+      0.15,
+      0.547,
+      0.11,
+      0.01
+     ]
+    },
+    {
+     "name": "mode_saisie",
+     "value": "imprime",
+     "raw": "Données saisis numériquement ou imprimées",
+     "confidence": 1.0,
+     "bbox": null
+    },
+    {
+     "name": "nir",
+     "value": "170051378341388",
+     "raw": "170051378341388",
+     "confidence": 1.0,
+     "bbox": [
+      0.15,
+      0.202,
+      0.3,
+      0.02
+     ]
+    },
+    {
+     "name": "nom",
+     "value": "PETIT",
+     "raw": "PETIT",
+     "confidence": 1.0,
+     "bbox": [
+      0.22,
+      0.158,
+      0.08,
+      0.01
+     ]
+    },
+    {
+     "name": "prenom",
+     "value": "ADAM",
+     "raw": "ADAM",
+     "confidence": 1.0,
+     "bbox": [
+      0.58,
+      0.158,
+      0.11,
+      0.01
+     ]
+    },
+    {
+     "name": "signature_medecin",
+     "value": "oui",
+     "raw": "Signature visible",
+     "confidence": 1.0,
+     "bbox": [
+      0.37,
+      0.58,
+      0.18,
+      0.03
+     ]
+    },
+    {
+     "name": "sorties",
+     "value": "non_autorisees",
+     "raw": "non autorisées (coché)",
+     "confidence": 1.0,
+     "bbox": [
+      0.22,
+      0.365,
+      0.16,
+      0.01
+     ]
+    },
+    {
+     "name": "sorties_sans_restriction_a_partir",
+     "value": null,
+     "raw": null,
+     "confidence": 1.0,
+     "bbox": null
+    },
+    {
+     "name": "temps_partiel_therapeutique",
+     "value": "non",
+     "raw": "Reprise à temps partiel pour motif thérapeutique (non coché)",
+     "confidence": 1.0,
+     "bbox": null
+    },
+    {
+     "name": "type_avis",
+     "value": "initial",
+     "raw": "Initial (coché)",
+     "confidence": 1.0,
+     "bbox": [
+      0.28,
+      0.125,
+      0.16,
+      0.01
+     ]
+    }
+   ]
+  },
+  {
+   "filename": "AAT_046.jpg",
+   "order": 17,
+   "mode_saisie": "manuscrit",
+   "doc_status": "valide",
+   "auto_status": "valide",
+   "doc_status_reason": "",
+   "min_confidence": 0.9,
+   "read_seconds": 21.1,
+   "fields": [
+    {
+     "name": "accident_tiers",
+     "value": "non",
+     "raw": "non coché",
+     "confidence": 0.99,
+     "bbox": null
+    },
+    {
+     "name": "date_debut",
+     "value": "2026-07-25",
+     "raw": "25.07.2026",
+     "confidence": 0.98,
+     "bbox": [
+      0.16,
+      0.3,
+      0.12,
+      0.03
+     ]
+    },
+    {
+     "name": "date_fin",
+     "value": "2026-08-15",
+     "raw": "15.08.2026",
+     "confidence": 0.98,
+     "bbox": [
+      0.4,
+      0.3,
+      0.1,
+      0.03
+     ]
+    },
+    {
+     "name": "date_prescription",
+     "value": "2026-07-25",
+     "raw": "25.07.2026",
+     "confidence": 0.98,
+     "bbox": [
+      0.16,
+      0.28,
+      0.12,
+      0.03
+     ]
+    },
+    {
+     "name": "employeur",
+     "value": "CABINET ARNAUD & FILS",
+     "raw": "CABINET ARNAUD & FILS",
+     "confidence": 0.96,
+     "bbox": [
+      0.14,
+      0.22,
+      0.45,
+      0.04
+     ]
+    },
+    {
+     "name": "medecin",
+     "value": "Dr Paul ROCHER",
+     "raw": "Dr Paul ROCHER",
+     "confidence": 1.0,
+     "bbox": [
+      0.05,
+      0.48,
+      0.15,
+      0.04
+     ]
+    },
+    {
+     "name": "medecin_rpps",
+     "value": "10686632663",
+     "raw": "10686632663",
+     "confidence": 1.0,
+     "bbox": [
+      0.06,
+      0.51,
+      0.15,
+      0.03
+     ]
+    },
+    {
+     "name": "mode_saisie",
+     "value": "manuscrit",
+     "raw": "nom et prénom manuscrits",
+     "confidence": 1.0,
+     "bbox": null
+    },
+    {
+     "name": "nir",
+     "value": "289055981600893",
+     "raw": "289055981600893",
+     "confidence": 1.0,
+     "bbox": [
+      0.14,
+      0.19,
+      0.35,
+      0.04
+     ]
+    },
+    {
+     "name": "nom",
+     "value": "FOURNIER",
+     "raw": "FOURNIER",
+     "confidence": 0.98,
+     "bbox": [
+      0.14,
+      0.15,
+      0.2,
+      0.04
+     ]
+    },
+    {
+     "name": "prenom",
+     "value": "EMMA",
+     "raw": "EMMA",
+     "confidence": 0.98,
+     "bbox": [
+      0.4,
+      0.16,
+      0.1,
+      0.03
+     ]
+    },
+    {
+     "name": "signature_medecin",
+     "value": "oui",
+     "raw": "signature manuscrite présente",
+     "confidence": 1.0,
+     "bbox": [
+      0.4,
+      0.55,
+      0.1,
+      0.05
+     ]
+    },
+    {
+     "name": "sorties",
+     "value": "non_autorisees",
+     "raw": "non autorisées",
+     "confidence": 1.0,
+     "bbox": [
+      0.21,
+      0.33,
+      0.15,
+      0.03
+     ]
+    },
+    {
+     "name": "sorties_sans_restriction_a_partir",
+     "value": null,
+     "raw": null,
+     "confidence": 0.9,
+     "bbox": null
+    },
+    {
+     "name": "temps_partiel_therapeutique",
+     "value": "non",
+     "raw": "non cochée",
+     "confidence": 0.99,
+     "bbox": null
+    },
+    {
+     "name": "type_avis",
+     "value": "prolongation",
+     "raw": "Prolongation",
+     "confidence": 1.0,
+     "bbox": [
+      0.12,
+      0.1,
+      0.15,
+      0.04
+     ]
+    }
+   ]
+  },
+  {
+   "filename": "AAT_008.jpg",
+   "order": 18,
+   "mode_saisie": "imprime",
+   "doc_status": "a_verifier",
+   "auto_status": "a_verifier",
+   "doc_status_reason": "Champ obligatoire illisible : NIR",
+   "min_confidence": 0.1,
+   "read_seconds": 19.8,
+   "fields": [
+    {
+     "name": "accident_tiers",
+     "value": "non",
+     "raw": "Arrêt en rapport avec un accident causé par un tiers",
+     "confidence": 1.0,
+     "bbox": null
+    },
+    {
+     "name": "date_debut",
+     "value": "2026-08-30",
+     "raw": "30/08/2026",
+     "confidence": 1.0,
+     "bbox": null
+    },
+    {
+     "name": "date_fin",
+     "value": "2026-09-02",
+     "raw": "02/09/2026",
+     "confidence": 1.0,
+     "bbox": null
+    },
+    {
+     "name": "date_prescription",
+     "value": "2026-08-29",
+     "raw": "29/08/2026",
+     "confidence": 1.0,
+     "bbox": null
+    },
+    {
+     "name": "employeur",
+     "value": "TRANSPORTS ROCHE SAS ZA des Pins 69800 Saint-Priest",
+     "raw": "TRANSPORTS ROCHE SAS ZA des Pins 69800 Saint-Priest",
+     "confidence": 1.0,
+     "bbox": null
+    },
+    {
+     "name": "medecin",
+     "value": "Dr Paul ROCHER",
+     "raw": "Dr Paul ROCHER",
+     "confidence": 1.0,
+     "bbox": null
+    },
+    {
+     "name": "medecin_rpps",
+     "value": "10067974034",
+     "raw": "10067974034",
+     "confidence": 1.0,
+     "bbox": null
+    },
+    {
+     "name": "mode_saisie",
+     "value": "imprime",
+     "raw": "Nom, prénom et dates saisis/imprimés en chiffres espacés",
+     "confidence": 1.0,
+     "bbox": null
+    },
+    {
+     "name": "nir",
+     "value": null,
+     "raw": "1781124617834??",
+     "confidence": 0.1,
+     "bbox": null
+    },
+    {
+     "name": "nom",
+     "value": "FERRIN",
+     "raw": "FERRIN",
+     "confidence": 1.0,
+     "bbox": null
+    },
+    {
+     "name": "prenom",
+     "value": "CABRTUS",
+     "raw": "CABRTUS",
+     "confidence": 1.0,
+     "bbox": null
+    },
+    {
+     "name": "signature_medecin",
+     "value": "oui",
+     "raw": "[signature visible]",
+     "confidence": 1.0,
+     "bbox": null
+    },
+    {
+     "name": "sorties",
+     "value": "non_autorisees",
+     "raw": "non autorisées",
+     "confidence": 1.0,
+     "bbox": null
+    },
+    {
+     "name": "sorties_sans_restriction_a_partir",
+     "value": null,
+     "raw": null,
+     "confidence": 1.0,
+     "bbox": null
+    },
+    {
+     "name": "temps_partiel_therapeutique",
+     "value": "non",
+     "raw": "Reprise à temps partiel pour motif thérapeutique",
+     "confidence": 1.0,
+     "bbox": null
+    },
+    {
+     "name": "type_avis",
+     "value": "initial",
+     "raw": "Initial",
+     "confidence": 1.0,
+     "bbox": null
+    }
+   ]
+  },
+  {
+   "filename": "AAT_045.jpg",
+   "order": 19,
+   "mode_saisie": "imprime",
+   "doc_status": "valide",
+   "auto_status": "valide",
+   "doc_status_reason": "",
+   "min_confidence": 0.98,
+   "read_seconds": 21.0,
+   "fields": [
+    {
+     "name": "accident_tiers",
+     "value": "non",
+     "raw": "Arrêt en rapport avec un accident causé par un tiers",
+     "confidence": 1.0,
+     "bbox": null
+    },
+    {
+     "name": "date_debut",
+     "value": "2026-08-07",
+     "raw": "07/08/2026",
+     "confidence": 1.0,
+     "bbox": [
+      0.15,
+      0.32,
+      0.11,
+      0.015
+     ]
+    },
+    {
+     "name": "date_fin",
+     "value": "2026-08-21",
+     "raw": "21/08/2026",
+     "confidence": 1.0,
+     "bbox": [
+      0.42,
+      0.32,
+      0.1,
+      0.015
+     ]
+    },
+    {
+     "name": "date_prescription",
+     "value": "2026-08-06",
+     "raw": "06/08/2026",
+     "confidence": 1.0,
+     "bbox": [
+      0.15,
+      0.3,
+      0.11,
+      0.01
+     ]
+    },
+    {
+     "name": "employeur",
+     "value": "CABINET ARNAUD & FILS",
+     "raw": "CABINET ARNAUD & FILS 27 rue Paradis, 13006 Marseille",
+     "confidence": 0.98,
+     "bbox": [
+      0.1,
+      0.24,
+      0.54,
+      0.02
+     ]
+    },
+    {
+     "name": "medecin",
+     "value": "Paul ROCHER",
+     "raw": "Dr Paul ROCHER",
+     "confidence": 1.0,
+     "bbox": [
+      0.05,
+      0.51,
+      0.12,
+      0.015
+     ]
+    },
+    {
+     "name": "medecin_rpps",
+     "value": "10554496475",
+     "raw": "10554496475",
+     "confidence": 1.0,
+     "bbox": [
+      0.08,
+      0.57,
+      0.07,
+      0.01
+     ]
+    },
+    {
+     "name": "mode_saisie",
+     "value": "imprime",
+     "raw": "Caractères dactylographiés en caractères majuscules",
+     "confidence": 1.0,
+     "bbox": null
+    },
+    {
+     "name": "nir",
+     "value": "201106908216681",
+     "raw": "201106908216681",
+     "confidence": 1.0,
+     "bbox": [
+      0.14,
+      0.2,
+      0.34,
+      0.02
+     ]
+    },
+    {
+     "name": "nom",
+     "value": "LAMBERT",
+     "raw": "LAMBERT",
+     "confidence": 1.0,
+     "bbox": [
+      0.08,
+      0.17,
+      0.17,
+      0.02
+     ]
+    },
+    {
+     "name": "prenom",
+     "value": "HÉLÈNE",
+     "raw": "HÉLÈNE",
+     "confidence": 1.0,
+     "bbox": [
+      0.38,
+      0.17,
+      0.1,
+      0.02
+     ]
+    },
+    {
+     "name": "signature_medecin",
+     "value": "oui",
+     "raw": "signature manuscrite présente",
+     "confidence": 1.0,
+     "bbox": [
+      0.22,
+      0.6,
+      0.22,
+      0.03
+     ]
+    },
+    {
+     "name": "sorties",
+     "value": "autorisees",
+     "raw": "autorisées",
+     "confidence": 1.0,
+     "bbox": [
+      0.1,
+      0.36,
+      0.04,
+      0.015
+     ]
+    },
+    {
+     "name": "sorties_sans_restriction_a_partir",
+     "value": "2026-08-08",
+     "raw": "08/08/2026",
+     "confidence": 1.0,
+     "bbox": [
+      0.26,
+      0.39,
+      0.1,
+      0.012
+     ]
+    },
+    {
+     "name": "temps_partiel_therapeutique",
+     "value": "non",
+     "raw": "Reprise à temps partiel pour motif thérapeutique",
+     "confidence": 1.0,
+     "bbox": null
+    },
+    {
+     "name": "type_avis",
+     "value": "initial",
+     "raw": "Initial",
+     "confidence": 1.0,
+     "bbox": [
+      0.27,
+      0.12,
+      0.08,
+      0.02
+     ]
+    }
+   ]
+  },
+  {
+   "filename": "AAT_007.jpg",
+   "order": 20,
+   "mode_saisie": "imprime",
+   "doc_status": "valide",
+   "auto_status": "valide",
+   "doc_status_reason": "",
+   "min_confidence": 0.95,
+   "read_seconds": 20.8,
+   "fields": [
+    {
+     "name": "accident_tiers",
+     "value": "non",
+     "raw": "case accident tiers non cochée",
+     "confidence": 0.95,
+     "bbox": [
+      0.34,
+      0.39,
+      0.01,
+      0.01
+     ]
+    },
+    {
+     "name": "date_debut",
+     "value": "2026-07-29",
+     "raw": "29/07/2026",
+     "confidence": 0.98,
+     "bbox": [
+      0.17,
+      0.3,
+      0.07,
+      0.01
+     ]
+    },
+    {
+     "name": "date_fin",
+     "value": "2026-08-05",
+     "raw": "05/08/2026",
+     "confidence": 0.98,
+     "bbox": [
+      0.36,
+      0.3,
+      0.07,
+      0.01
+     ]
+    },
+    {
+     "name": "date_prescription",
+     "value": "2026-07-29",
+     "raw": "29/07/2026",
+     "confidence": 0.98,
+     "bbox": [
+      0.16,
+      0.27,
+      0.07,
+      0.01
+     ]
+    },
+    {
+     "name": "employeur",
+     "value": "SUPER MARCHÉ DES HALLES",
+     "raw": "SUPER MARCHÉ DES HALLES 3 place du Marché, 44000 Nantes",
+     "confidence": 0.95,
+     "bbox": [
+      0.09,
+      0.22,
+      0.29,
+      0.01
+     ]
+    },
+    {
+     "name": "medecin",
+     "value": "Dr Marc VIDAL",
+     "raw": "Dr Marc VIDAL",
+     "confidence": 0.98,
+     "bbox": [
+      0.07,
+      0.48,
+      0.11,
+      0.01
+     ]
+    },
+    {
+     "name": "medecin_rpps",
+     "value": "10957885685",
+     "raw": "10957885685",
+     "confidence": 0.98,
+     "bbox": [
+      0.14,
+      0.51,
+      0.08,
+      0.01
+     ]
+    },
+    {
+     "name": "mode_saisie",
+     "value": "imprime",
+     "raw": "Noms, prénoms et dates saisis numériquement",
+     "confidence": 1.0,
+     "bbox": null
+    },
+    {
+     "name": "nir",
+     "value": "267057570925021",
+     "raw": "267057570925021",
+     "confidence": 1.0,
+     "bbox": [
+      0.15,
+      0.19,
+      0.28,
+      0.02
+     ]
+    },
+    {
+     "name": "nom",
+     "value": "FRANCOIS",
+     "raw": "FRANCOIS",
+     "confidence": 0.98,
+     "bbox": [
+      0.09,
+      0.16,
+      0.11,
+      0.01
+     ]
+    },
+    {
+     "name": "prenom",
+     "value": "EMMA",
+     "raw": "EMMA",
+     "confidence": 0.98,
+     "bbox": [
+      0.41,
+      0.16,
+      0.06,
+      0.01
+     ]
+    },
+    {
+     "name": "signature_medecin",
+     "value": "oui",
+     "raw": "Signature manuscrite présente",
+     "confidence": 0.98,
+     "bbox": [
+      0.39,
+      0.53,
+      0.11,
+      0.02
+     ]
+    },
+    {
+     "name": "sorties",
+     "value": "autorisees",
+     "raw": "X autorisées",
+     "confidence": 0.98,
+     "bbox": [
+      0.11,
+      0.33,
+      0.04,
+      0.01
+     ]
+    },
+    {
+     "name": "sorties_sans_restriction_a_partir",
+     "value": "2026-07-31",
+     "raw": "31/07/2026",
+     "confidence": 0.98,
+     "bbox": [
+      0.29,
+      0.36,
+      0.07,
+      0.01
+     ]
+    },
+    {
+     "name": "temps_partiel_therapeutique",
+     "value": "non",
+     "raw": "case Reprise à temps partiel non cochée",
+     "confidence": 0.95,
+     "bbox": [
+      0.07,
+      0.39,
+      0.01,
+      0.01
+     ]
+    },
+    {
+     "name": "type_avis",
+     "value": "initial",
+     "raw": "X sur Initial, case cochée",
+     "confidence": 0.98,
+     "bbox": [
+      0.11,
+      0.11,
+      0.07,
+      0.01
+     ]
+    }
+   ]
+  },
+  {
+   "filename": "AAT_013.jpg",
+   "order": 21,
+   "mode_saisie": "imprime",
+   "doc_status": "valide",
+   "auto_status": "valide",
+   "doc_status_reason": "",
+   "min_confidence": 1.0,
+   "read_seconds": 21.9,
+   "fields": [
+    {
+     "name": "accident_tiers",
+     "value": "non",
+     "raw": "non coché",
+     "confidence": 1.0,
+     "bbox": null
+    },
+    {
+     "name": "date_debut",
+     "value": "2026-09-10",
+     "raw": "10/09/2026",
+     "confidence": 1.0,
+     "bbox": [
+      0.18,
+      0.325,
+      0.1,
+      0.015
+     ]
+    },
+    {
+     "name": "date_fin",
+     "value": "2026-09-12",
+     "raw": "12/09/2026",
+     "confidence": 1.0,
+     "bbox": [
+      0.48,
+      0.322,
+      0.1,
+      0.015
+     ]
+    },
+    {
+     "name": "date_prescription",
+     "value": "2026-09-10",
+     "raw": "10/09/2026",
+     "confidence": 1.0,
+     "bbox": [
+      0.18,
+      0.29,
+      0.1,
+      0.015
+     ]
+    },
+    {
+     "name": "employeur",
+     "value": "BOULANGERIE DU MIDI",
+     "raw": "BOULANGERIE DU MIDI",
+     "confidence": 1.0,
+     "bbox": [
+      0.12,
+      0.215,
+      0.48,
+      0.02
+     ]
+    },
+    {
+     "name": "medecin",
+     "value": "Dr Claire FABRE",
+     "raw": "Dr Claire FABRE",
+     "confidence": 1.0,
+     "bbox": [
+      0.06,
+      0.522,
+      0.14,
+      0.015
+     ]
+    },
+    {
+     "name": "medecin_rpps",
+     "value": "10541199867",
+     "raw": "10541199867",
+     "confidence": 1.0,
+     "bbox": [
+      0.12,
+      0.568,
+      0.17,
+      0.015
+     ]
+    },
+    {
+     "name": "mode_saisie",
+     "value": "imprime",
+     "raw": "les champs nom, prénom et dates sont saisis à la machine",
+     "confidence": 1.0,
+     "bbox": null
+    },
+    {
+     "name": "nir",
+     "value": "284094447346369",
+     "raw": "284094447346369",
+     "confidence": 1.0,
+     "bbox": [
+      0.15,
+      0.19,
+      0.39,
+      0.03
+     ]
+    },
+    {
+     "name": "nom",
+     "value": "HENRY",
+     "raw": "HENRY",
+     "confidence": 1.0,
+     "bbox": [
+      0.08,
+      0.185,
+      0.08,
+      0.015
+     ]
+    },
+    {
+     "name": "prenom",
+     "value": "EMMA",
+     "raw": "EMMA",
+     "confidence": 1.0,
+     "bbox": [
+      0.09,
+      0.175,
+      0.07,
+      0.015
+     ]
+    },
+    {
+     "name": "signature_medecin",
+     "value": "oui",
+     "raw": "présente",
+     "confidence": 1.0,
+     "bbox": [
+      0.36,
+      0.59,
+      0.12,
+      0.02
+     ]
+    },
+    {
+     "name": "sorties",
+     "value": "autorisees",
+     "raw": "autorisees",
+     "confidence": 1.0,
+     "bbox": [
+      0.11,
+      0.382,
+      0.1,
+      0.015
+     ]
+    },
+    {
+     "name": "sorties_sans_restriction_a_partir",
+     "value": null,
+     "raw": null,
+     "confidence": 1.0,
+     "bbox": null
+    },
+    {
+     "name": "temps_partiel_therapeutique",
+     "value": "non",
+     "raw": "non coché",
+     "confidence": 1.0,
+     "bbox": null
+    },
+    {
+     "name": "type_avis",
+     "value": "initial",
+     "raw": "Initial",
+     "confidence": 1.0,
+     "bbox": [
+      0.13,
+      0.12,
+      0.16,
+      0.015
+     ]
+    }
+   ]
+  },
+  {
+   "filename": "AAT_026.jpg",
+   "order": 22,
+   "mode_saisie": "manuscrit",
+   "doc_status": "a_verifier",
+   "auto_status": "a_verifier",
+   "doc_status_reason": "Champ obligatoire illisible : NIR",
+   "min_confidence": 0.1,
+   "read_seconds": 21.3,
+   "fields": [
+    {
+     "name": "accident_tiers",
+     "value": "non",
+     "raw": "Arrêt en rapport avec un accident causé par un tiers",
+     "confidence": 1.0,
+     "bbox": null
+    },
+    {
+     "name": "date_debut",
+     "value": "2026-01-27",
+     "raw": "27/01/2026",
+     "confidence": 1.0,
+     "bbox": null
+    },
+    {
+     "name": "date_fin",
+     "value": "2026-02-08",
+     "raw": "08/02/2026",
+     "confidence": 1.0,
+     "bbox": [
+      0.37,
+      0.29,
+      0.12,
+      0.04
+     ]
+    },
+    {
+     "name": "date_prescription",
+     "value": "2026-01-27",
+     "raw": "27/01/2026",
+     "confidence": 1.0,
+     "bbox": null
+    },
+    {
+     "name": "employeur",
+     "value": "ATELIERS LEBRUN",
+     "raw": "ATELIERS LEBRUN",
+     "confidence": 0.95,
+     "bbox": [
+      0.12,
+      0.21,
+      0.48,
+      0.04
+     ]
+    },
+    {
+     "name": "medecin",
+     "value": "Dr Karim BENALI",
+     "raw": "Dr Karim BENALI",
+     "confidence": 1.0,
+     "bbox": null
+    },
+    {
+     "name": "medecin_rpps",
+     "value": "1010371293",
+     "raw": "1010371293",
+     "confidence": 1.0,
+     "bbox": null
+    },
+    {
+     "name": "mode_saisie",
+     "value": "manuscrit",
+     "raw": "LEFEVRE, THÉO, 27/01/2026, 08/02/2026",
+     "confidence": 1.0,
+     "bbox": null
+    },
+    {
+     "name": "nir",
+     "value": null,
+     "raw": "???????????????",
+     "confidence": 0.1,
+     "bbox": [
+      0.17,
+      0.18,
+      0.32,
+      0.04
+     ]
+    },
+    {
+     "name": "nom",
+     "value": "LEFEVRE",
+     "raw": "LEFEVRE",
+     "confidence": 1.0,
+     "bbox": [
+      0.28,
+      0.15,
+      0.12,
+      0.04
+     ]
+    },
+    {
+     "name": "prenom",
+     "value": "THÉO",
+     "raw": "THÉO",
+     "confidence": 1.0,
+     "bbox": [
+      0.42,
+      0.15,
+      0.05,
+      0.04
+     ]
+    },
+    {
+     "name": "signature_medecin",
+     "value": "oui",
+     "raw": "27/01/2026",
+     "confidence": 1.0,
+     "bbox": null
+    },
+    {
+     "name": "sorties",
+     "value": "autorisees",
+     "raw": "autorisées",
+     "confidence": 1.0,
+     "bbox": null
+    },
+    {
+     "name": "sorties_sans_restriction_a_partir",
+     "value": null,
+     "raw": null,
+     "confidence": 0.98,
+     "bbox": null
+    },
+    {
+     "name": "temps_partiel_therapeutique",
+     "value": "non",
+     "raw": "Reprise à temps partiel pour motif thérapeutique",
+     "confidence": 1.0,
+     "bbox": null
+    },
+    {
+     "name": "type_avis",
+     "value": "initial",
+     "raw": "Initial",
+     "confidence": 1.0,
+     "bbox": [
+      0.13,
+      0.06,
+      0.04,
+      0.02
+     ]
+    }
+   ]
+  },
+  {
+   "filename": "AAT_019.jpg",
+   "order": 23,
+   "mode_saisie": "imprime",
+   "doc_status": "valide",
+   "auto_status": "valide",
+   "doc_status_reason": "",
+   "min_confidence": 0.95,
+   "read_seconds": 22.1,
+   "fields": [
+    {
+     "name": "accident_tiers",
+     "value": "non",
+     "raw": "[boîte non cochée]",
+     "confidence": 1.0,
+     "bbox": null
+    },
+    {
+     "name": "date_debut",
+     "value": "2026-07-06",
+     "raw": "06/07/2026",
+     "confidence": 1.0,
+     "bbox": [
+      0.404,
+      0.343,
+      0.084,
+      0.015
+     ]
+    },
+    {
+     "name": "date_fin",
+     "value": "2026-07-13",
+     "raw": "13/07/2026",
+     "confidence": 1.0,
+     "bbox": [
+      0.479,
+      0.345,
+      0.08,
+      0.016
+     ]
+    },
+    {
+     "name": "date_prescription",
+     "value": "2026-07-06",
+     "raw": "06/07/2026",
+     "confidence": 1.0,
+     "bbox": [
+      0.193,
+      0.312,
+      0.084,
+      0.018
+     ]
+    },
+    {
+     "name": "employeur",
+     "value": "CABINET ARNAUD & FILS",
+     "raw": "CABINET ARNAUD & FILS 27 rue Paradis, 13006 Marseille",
+     "confidence": 0.95,
+     "bbox": [
+      0.154,
+      0.244,
+      0.336,
+      0.018
+     ]
+    },
+    {
+     "name": "medecin",
+     "value": "Dr Paul ROCHER",
+     "raw": "Dr Paul ROCHER",
+     "confidence": 1.0,
+     "bbox": [
+      0.134,
+      0.539,
+      0.116,
+      0.015
+     ]
+    },
+    {
+     "name": "medecin_rpps",
+     "value": "10785854973",
+     "raw": "10785854973",
+     "confidence": 1.0,
+     "bbox": [
+      0.177,
+      0.576,
+      0.087,
+      0.014
+     ]
+    },
+    {
+     "name": "mode_saisie",
+     "value": "imprime",
+     "raw": "imprimé sur formulaire",
+     "confidence": 1.0,
+     "bbox": null
+    },
+    {
+     "name": "nir",
+     "value": "197069953938623",
+     "raw": "197069953938623",
+     "confidence": 1.0,
+     "bbox": [
+      0.148,
+      0.202,
+      0.378,
+      0.026
+     ]
+    },
+    {
+     "name": "nom",
+     "value": "ROUSSEAU",
+     "raw": "ROUSSEAU",
+     "confidence": 1.0,
+     "bbox": [
+      0.261,
+      0.169,
+      0.142,
+      0.02
+     ]
+    },
+    {
+     "name": "prenom",
+     "value": "GABRIEL",
+     "raw": "GABRIEL",
+     "confidence": 1.0,
+     "bbox": [
+      0.431,
+      0.173,
+      0.062,
+      0.015
+     ]
+    },
+    {
+     "name": "signature_medecin",
+     "value": "oui",
+     "raw": "[signature visible]",
+     "confidence": 1.0,
+     "bbox": [
+      0.401,
+      0.604,
+      0.081,
+      0.016
+     ]
+    },
+    {
+     "name": "sorties",
+     "value": "autorisees",
+     "raw": "autorisées",
+     "confidence": 1.0,
+     "bbox": [
+      0.205,
+      0.368,
+      0.071,
+      0.016
+     ]
+    },
+    {
+     "name": "sorties_sans_restriction_a_partir",
+     "value": null,
+     "raw": null,
+     "confidence": 1.0,
+     "bbox": null
+    },
+    {
+     "name": "temps_partiel_therapeutique",
+     "value": "non",
+     "raw": "[boîte non cochée]",
+     "confidence": 1.0,
+     "bbox": null
+    },
+    {
+     "name": "type_avis",
+     "value": "initial",
+     "raw": "Initial",
+     "confidence": 1.0,
+     "bbox": [
+      0.357,
+      0.102,
+      0.052,
+      0.016
+     ]
+    }
+   ]
+  },
+  {
+   "filename": "AAT_037.jpg",
+   "order": 24,
+   "mode_saisie": "imprime",
+   "doc_status": "a_verifier",
+   "auto_status": "a_verifier",
+   "doc_status_reason": "NIR corrigé proposé : 1 79 24 75 123 456 89 (chiffre 4 lu 0, probablement 2)",
+   "min_confidence": 0.6,
+   "read_seconds": 20.9,
+   "fields": [
+    {
+     "name": "accident_tiers",
+     "value": "non",
+     "raw": "[ ] Arrêt en rapport avec un accident causé par un tiers",
+     "confidence": 0.6,
+     "bbox": null
+    },
+    {
+     "name": "date_debut",
+     "value": "2026-07-30",
+     "raw": "30/07/2026",
+     "confidence": 1.0,
+     "bbox": [
+      0.21,
+      0.39,
+      0.1,
+      0.03
+     ]
+    },
+    {
+     "name": "date_fin",
+     "value": "2026-08-04",
+     "raw": "04/08/2026",
+     "confidence": 1.0,
+     "bbox": [
+      0.41,
+      0.39,
+      0.09,
+      0.03
+     ]
+    },
+    {
+     "name": "date_prescription",
+     "value": "2026-07-30",
+     "raw": "30/07/2026",
+     "confidence": 1.0,
+     "bbox": [
+      0.21,
+      0.36,
+      0.1,
+      0.03
+     ]
+    },
+    {
+     "name": "employeur",
+     "value": "TRANSPORTS ROCHE SAS",
+     "raw": "TRANSPORTS ROCHE SAS",
+     "confidence": 0.9,
+     "bbox": [
+      0.17,
+      0.32,
+      0.56,
+      0.03
+     ]
+    },
+    {
+     "name": "medecin",
+     "value": "Dr KARIM BENALI",
+     "raw": "Dr Karim BENALI",
+     "confidence": 1.0,
+     "bbox": [
+      0.09,
+      0.57,
+      0.17,
+      0.03
+     ]
+    },
+    {
+     "name": "medecin_rpps",
+     "value": "10064842294",
+     "raw": "10064842294",
+     "confidence": 1.0,
+     "bbox": [
+      0.11,
+      0.65,
+      0.09,
+      0.02
+     ]
+    },
+    {
+     "name": "mode_saisie",
+     "value": "imprime",
+     "raw": "Nom, prénom et dates imprimés",
+     "confidence": 1.0,
+     "bbox": null
+    },
+    {
+     "name": "nir",
+     "value": "179047512345689",
+     "raw": "179047512345689",
+     "confidence": 1.0,
+     "bbox": [
+      0.19,
+      0.28,
+      0.34,
+      0.03
+     ]
+    },
+    {
+     "name": "nom",
+     "value": "VINCENT",
+     "raw": "VINCENT",
+     "confidence": 1.0,
+     "bbox": [
+      0.09,
+      0.25,
+      0.18,
+      0.04
+     ]
+    },
+    {
+     "name": "prenom",
+     "value": "RAPHAËL",
+     "raw": "RAPHAËL",
+     "confidence": 1.0,
+     "bbox": [
+      0.4,
+      0.24,
+      0.19,
+      0.04
+     ]
+    },
+    {
+     "name": "signature_medecin",
+     "value": "oui",
+     "raw": "Signature visible",
+     "confidence": 1.0,
+     "bbox": [
+      0.38,
+      0.6,
+      0.17,
+      0.04
+     ]
+    },
+    {
+     "name": "sorties",
+     "value": "autorisees",
+     "raw": "X autorisées",
+     "confidence": 1.0,
+     "bbox": [
+      0.15,
+      0.43,
+      0.02,
+      0.03
+     ]
+    },
+    {
+     "name": "sorties_sans_restriction_a_partir",
+     "value": "2026-08-02",
+     "raw": "02/08/2026",
+     "confidence": 1.0,
+     "bbox": [
+      0.3,
+      0.46,
+      0.08,
+      0.03
+     ]
+    },
+    {
+     "name": "temps_partiel_therapeutique",
+     "value": "non",
+     "raw": "[ ] Reprise au temps partiel pour motif thérapeutique",
+     "confidence": 0.9,
+     "bbox": null
+    },
+    {
+     "name": "type_avis",
+     "value": "prolongation",
+     "raw": "Prolongation",
+     "confidence": 1.0,
+     "bbox": [
+      0.29,
+      0.21,
+      0.12,
+      0.04
+     ]
+    }
+   ]
+  },
+  {
+   "filename": "AAT_027.jpg",
+   "order": 25,
+   "mode_saisie": "manuscrit",
+   "doc_status": "valide",
+   "auto_status": "valide",
+   "doc_status_reason": "",
+   "min_confidence": 1.0,
+   "read_seconds": 21.8,
+   "fields": [
+    {
+     "name": "accident_tiers",
+     "value": "non",
+     "raw": "case non cochée",
+     "confidence": 1.0,
+     "bbox": [
+      0.38,
+      0.38,
+      0.38,
+      0.03
+     ]
+    },
+    {
+     "name": "date_debut",
+     "value": "2026-06-04",
+     "raw": "04.06.2026",
+     "confidence": 1.0,
+     "bbox": [
+      0.18,
+      0.29,
+      0.38,
+      0.03
+     ]
+    },
+    {
+     "name": "date_fin",
+     "value": "2026-06-18",
+     "raw": "18.06.2026",
+     "confidence": 1.0,
+     "bbox": [
+      0.52,
+      0.29,
+      0.38,
+      0.03
+     ]
+    },
+    {
+     "name": "date_prescription",
+     "value": "2026-06-04",
+     "raw": "04.06.2026",
+     "confidence": 1.0,
+     "bbox": [
+      0.18,
+      0.26,
+      0.38,
+      0.03
+     ]
+    },
+    {
+     "name": "employeur",
+     "value": "CLINIQUE DES ACACIAS",
+     "raw": "CLINIQUE DES ACACIAS",
+     "confidence": 1.0,
+     "bbox": [
+      0.18,
+      0.23,
+      0.38,
+      0.03
+     ]
+    },
+    {
+     "name": "medecin",
+     "value": "Dr Karim BENALI",
+     "raw": "Dr Karim BENALI",
+     "confidence": 1.0,
+     "bbox": [
+      0.09,
+      0.47,
+      0.38,
+      0.06
+     ]
+    },
+    {
+     "name": "medecin_rpps",
+     "value": "058442624",
+     "raw": "058442624",
+     "confidence": 1.0,
+     "bbox": [
+      0.09,
+      0.51,
+      0.38,
+      0.03
+     ]
+    },
+    {
+     "name": "mode_saisie",
+     "value": "manuscrit",
+     "raw": "mélange main et saisie",
+     "confidence": 1.0,
+     "bbox": null
+    },
+    {
+     "name": "nir",
+     "value": "173023171901279",
+     "raw": "173023171901279",
+     "confidence": 1.0,
+     "bbox": [
+      0.18,
+      0.19,
+      0.35,
+      0.04
+     ]
+    },
+    {
+     "name": "nom",
+     "value": "FOURNIER",
+     "raw": "FOURNIER",
+     "confidence": 1.0,
+     "bbox": [
+      0.18,
+      0.16,
+      0.38,
+      0.03
+     ]
+    },
+    {
+     "name": "prenom",
+     "value": "THÉO",
+     "raw": "THÉO",
+     "confidence": 1.0,
+     "bbox": [
+      0.52,
+      0.16,
+      0.38,
+      0.04
+     ]
+    },
+    {
+     "name": "signature_medecin",
+     "value": "oui",
+     "raw": "signature présente",
+     "confidence": 1.0,
+     "bbox": [
+      0.18,
+      0.55,
+      0.38,
+      0.05
+     ]
+    },
+    {
+     "name": "sorties",
+     "value": "autorisees",
+     "raw": "autorisées (coché)",
+     "confidence": 1.0,
+     "bbox": [
+      0.18,
+      0.32,
+      0.38,
+      0.03
+     ]
+    },
+    {
+     "name": "sorties_sans_restriction_a_partir",
+     "value": null,
+     "raw": null,
+     "confidence": 1.0,
+     "bbox": null
+    },
+    {
+     "name": "temps_partiel_therapeutique",
+     "value": "non",
+     "raw": "case non cochée",
+     "confidence": 1.0,
+     "bbox": [
+      0.18,
+      0.41,
+      0.38,
+      0.03
+     ]
+    },
+    {
+     "name": "type_avis",
+     "value": "initial",
+     "raw": "Initial (coché)",
+     "confidence": 1.0,
+     "bbox": [
+      0.18,
+      0.09,
+      0.38,
+      0.03
+     ]
+    }
+   ]
+  },
+  {
+   "filename": "AAT_011.jpg",
+   "order": 26,
+   "mode_saisie": "imprime",
+   "doc_status": "valide",
+   "auto_status": "valide",
+   "doc_status_reason": "",
+   "min_confidence": 0.96,
+   "read_seconds": 21.5,
+   "fields": [
+    {
+     "name": "accident_tiers",
+     "value": "non",
+     "raw": "case vide",
+     "confidence": 0.98,
+     "bbox": null
+    },
+    {
+     "name": "date_debut",
+     "value": "2026-08-22",
+     "raw": "22/08/2026",
+     "confidence": 1.0,
+     "bbox": [
+      0.178,
+      0.252,
+      0.087,
+      0.017
+     ]
+    },
+    {
+     "name": "date_fin",
+     "value": "2026-09-05",
+     "raw": "05/09/2026",
+     "confidence": 1.0,
+     "bbox": [
+      0.288,
+      0.252,
+      0.09,
+      0.015
+     ]
+    },
+    {
+     "name": "date_prescription",
+     "value": "2026-08-22",
+     "raw": "22/08/2026",
+     "confidence": 1.0,
+     "bbox": [
+      0.185,
+      0.233,
+      0.085,
+      0.015
+     ]
+    },
+    {
+     "name": "employeur",
+     "value": "MENUISERIE VERT BOIS",
+     "raw": "MENUISERIE VERT BOIS",
+     "confidence": 0.98,
+     "bbox": [
+      0.277,
+      0.163,
+      0.47,
+      0.02
+     ]
+    },
+    {
+     "name": "medecin",
+     "value": "Dr Sophie MARCHAND",
+     "raw": "Dr Sophie MARCHAND",
+     "confidence": 1.0,
+     "bbox": [
+      0.065,
+      0.345,
+      0.225,
+      0.018
+     ]
+    },
+    {
+     "name": "medecin_rpps",
+     "value": "10053773515",
+     "raw": "10053773515",
+     "confidence": 1.0,
+     "bbox": [
+      0.128,
+      0.355,
+      0.1,
+      0.01
+     ]
+    },
+    {
+     "name": "mode_saisie",
+     "value": "imprime",
+     "raw": "caractères saisis numériquement",
+     "confidence": 1.0,
+     "bbox": null
+    },
+    {
+     "name": "nir",
+     "value": "271076985450273",
+     "raw": "271076985450273",
+     "confidence": 1.0,
+     "bbox": [
+      0.16,
+      0.198,
+      0.349,
+      0.016
+     ]
+    },
+    {
+     "name": "nom",
+     "value": "HENRY",
+     "raw": "HENRY",
+     "confidence": 0.98,
+     "bbox": [
+      0.16,
+      0.161,
+      0.11,
+      0.01
+     ]
+    },
+    {
+     "name": "prenom",
+     "value": "ANATS",
+     "raw": "ANATS",
+     "confidence": 0.98,
+     "bbox": [
+      0.158,
+      0.177,
+      0.07,
+      0.01
+     ]
+    },
+    {
+     "name": "signature_medecin",
+     "value": "oui",
+     "raw": "présence signature manuscrite",
+     "confidence": 1.0,
+     "bbox": [
+      0.071,
+      0.37,
+      0.277,
+      0.035
+     ]
+    },
+    {
+     "name": "sorties",
+     "value": "autorisees",
+     "raw": "autorisées",
+     "confidence": 1.0,
+     "bbox": [
+      0.183,
+      0.271,
+      0.09,
+      0.014
+     ]
+    },
+    {
+     "name": "sorties_sans_restriction_a_partir",
+     "value": "2026-08-23",
+     "raw": "23/08/2026",
+     "confidence": 0.96,
+     "bbox": [
+      0.438,
+      0.286,
+      0.097,
+      0.014
+     ]
+    },
+    {
+     "name": "temps_partiel_therapeutique",
+     "value": "non",
+     "raw": "case vide",
+     "confidence": 0.98,
+     "bbox": null
+    },
+    {
+     "name": "type_avis",
+     "value": "initial",
+     "raw": "Initial",
+     "confidence": 1.0,
+     "bbox": [
+      0.15,
+      0.1,
+      0.115,
+      0.005
+     ]
+    }
+   ]
+  },
+  {
+   "filename": "AAT_016.jpg",
+   "order": 27,
+   "mode_saisie": "imprime",
+   "doc_status": "bloquant",
+   "auto_status": "bloquant",
+   "doc_status_reason": "Date de fin antérieure à la date de début",
+   "min_confidence": 0.95,
+   "read_seconds": 21.9,
+   "fields": [
+    {
+     "name": "accident_tiers",
+     "value": "non",
+     "raw": "☐ Arrêt en rapport avec un accident causé par un tiers",
+     "confidence": 1.0,
+     "bbox": null
+    },
+    {
+     "name": "date_debut",
+     "value": "2026-06-06",
+     "raw": "06/06/2026",
+     "confidence": 1.0,
+     "bbox": [
+      0.2,
+      0.33,
+      0.12,
+      0.02
+     ]
+    },
+    {
+     "name": "date_fin",
+     "value": "2026-06-01",
+     "raw": "01/06/2026",
+     "confidence": 1.0,
+     "bbox": [
+      0.36,
+      0.33,
+      0.12,
+      0.02
+     ]
+    },
+    {
+     "name": "date_prescription",
+     "value": "2026-06-06",
+     "raw": "06/06/2026",
+     "confidence": 1.0,
+     "bbox": [
+      0.16,
+      0.31,
+      0.12,
+      0.02
+     ]
+    },
+    {
+     "name": "employeur",
+     "value": "HOTEL LE BELVEDERE",
+     "raw": "HOTEL LE BELVEDERE - 1 promenade du Lac - 74000 Annecy",
+     "confidence": 1.0,
+     "bbox": [
+      0.15,
+      0.24,
+      0.25,
+      0.02
+     ]
+    },
+    {
+     "name": "medecin",
+     "value": "Dr Marc VIDAL",
+     "raw": "Dr Marc VIDAL",
+     "confidence": 1.0,
+     "bbox": [
+      0.08,
+      0.56,
+      0.12,
+      0.02
+     ]
+    },
+    {
+     "name": "medecin_rpps",
+     "value": "10722170430",
+     "raw": "10722170430",
+     "confidence": 1.0,
+     "bbox": [
+      0.08,
+      0.61,
+      0.12,
+      0.01
+     ]
+    },
+    {
+     "name": "mode_saisie",
+     "value": "imprime",
+     "raw": "Nom, prénom et dates en caractères d'imprimerie (typewriter/OCR)",
+     "confidence": 1.0,
+     "bbox": null
+    },
+    {
+     "name": "nir",
+     "value": "284093185179894",
+     "raw": "284093185179894",
+     "confidence": 0.95,
+     "bbox": [
+      0.15,
+      0.21,
+      0.34,
+      0.03
+     ]
+    },
+    {
+     "name": "nom",
+     "value": "LEROY",
+     "raw": "LEROY",
+     "confidence": 1.0,
+     "bbox": [
+      0.08,
+      0.17,
+      0.12,
+      0.02
+     ]
+    },
+    {
+     "name": "prenom",
+     "value": "EMMA",
+     "raw": "EMMA",
+     "confidence": 1.0,
+     "bbox": [
+      0.08,
+      0.19,
+      0.1,
+      0.02
+     ]
+    },
+    {
+     "name": "signature_medecin",
+     "value": "oui",
+     "raw": "Signature manuscrite présente",
+     "confidence": 1.0,
+     "bbox": [
+      0.41,
+      0.67,
+      0.14,
+      0.04
+     ]
+    },
+    {
+     "name": "sorties",
+     "value": "non_autorisees",
+     "raw": "☒ non autorisées",
+     "confidence": 1.0,
+     "bbox": [
+      0.42,
+      0.37,
+      0.02,
+      0.01
+     ]
+    },
+    {
+     "name": "sorties_sans_restriction_a_partir",
+     "value": null,
+     "raw": null,
+     "confidence": 1.0,
+     "bbox": null
+    },
+    {
+     "name": "temps_partiel_therapeutique",
+     "value": "non",
+     "raw": "☐ Reprise à temps partiel pour motif thérapeutique",
+     "confidence": 1.0,
+     "bbox": null
+    },
+    {
+     "name": "type_avis",
+     "value": "initial",
+     "raw": "☒ Initial",
+     "confidence": 1.0,
+     "bbox": [
+      0.26,
+      0.11,
+      0.02,
+      0.01
+     ]
+    }
+   ]
+  },
+  {
+   "filename": "AAT_041.jpg",
+   "order": 28,
+   "mode_saisie": "imprime",
+   "doc_status": "a_verifier",
+   "auto_status": "a_verifier",
+   "doc_status_reason": "Champ obligatoire illisible : NIR | Signature du médecin absente",
+   "min_confidence": 0.1,
+   "read_seconds": 21.6,
+   "fields": [
+    {
+     "name": "accident_tiers",
+     "value": "non",
+     "raw": "",
+     "confidence": 0.95,
+     "bbox": [
+      0.08,
+      0.65,
+      0.45,
+      0.02
+     ]
+    },
+    {
+     "name": "date_debut",
+     "value": "2026-08-18",
+     "raw": "18/08/2026",
+     "confidence": 0.98,
+     "bbox": [
+      0.1,
+      0.44,
+      0.19,
+      0.02
+     ]
+    },
+    {
+     "name": "date_fin",
+     "value": "2026-09-08",
+     "raw": "08/09/2026",
+     "confidence": 0.98,
+     "bbox": [
+      0.1,
+      0.44,
+      0.19,
+      0.02
+     ]
+    },
+    {
+     "name": "date_prescription",
+     "value": "2026-08-18",
+     "raw": "18/08/2026",
+     "confidence": 0.98,
+     "bbox": [
+      0.2,
+      0.92,
+      0.16,
+      0.02
+     ]
+    },
+    {
+     "name": "employeur",
+     "value": "MENUISERIE VERT BOIS",
+     "raw": "MENUISERIE VERT BOIS",
+     "confidence": 0.95,
+     "bbox": [
+      0.4,
+      0.27,
+      0.47,
+      0.01
+     ]
+    },
+    {
+     "name": "medecin",
+     "value": "Dr Paul ROCHER",
+     "raw": "Dr Paul ROCHER",
+     "confidence": 0.99,
+     "bbox": [
+      0.14,
+      0.7,
+      0.2,
+      0.02
+     ]
+    },
+    {
+     "name": "medecin_rpps",
+     "value": "10103886291",
+     "raw": "10103886291",
+     "confidence": 0.99,
+     "bbox": [
+      0.14,
+      0.72,
+      0.11,
+      0.02
+     ]
+    },
+    {
+     "name": "mode_saisie",
+     "value": "imprime",
+     "raw": "Modèle de test - inspiré du volet 3 (prescription en ligne)",
+     "confidence": 0.98,
+     "bbox": null
+    },
+    {
+     "name": "nir",
+     "value": null,
+     "raw": "28086923638816?",
+     "confidence": 0.1,
+     "bbox": [
+      0.21,
+      0.26,
+      0.25,
+      0.02
+     ]
+    },
+    {
+     "name": "nom",
+     "value": "SIMON",
+     "raw": "SIMON",
+     "confidence": 0.98,
+     "bbox": [
+      0.35,
+      0.64,
+      0.1,
+      0.02
+     ]
+    },
+    {
+     "name": "prenom",
+     "value": "ANAÏS",
+     "raw": "ANAÏS",
+     "confidence": 0.98,
+     "bbox": [
+      0.36,
+      0.63,
+      0.1,
+      0.02
+     ]
+    },
+    {
+     "name": "signature_medecin",
+     "value": "non",
+     "raw": "",
+     "confidence": 0.95,
+     "bbox": [
+      0.25,
+      0.8,
+      0.15,
+      0.03
+     ]
+    },
+    {
+     "name": "sorties",
+     "value": "non_autorisees",
+     "raw": "non autorisées",
+     "confidence": 0.98,
+     "bbox": [
+      0.14,
+      0.47,
+      0.28,
+      0.02
+     ]
+    },
+    {
+     "name": "sorties_sans_restriction_a_partir",
+     "value": null,
+     "raw": null,
+     "confidence": 1.0,
+     "bbox": null
+    },
+    {
+     "name": "temps_partiel_therapeutique",
+     "value": "non",
+     "raw": "",
+     "confidence": 0.95,
+     "bbox": [
+      0.14,
+      0.52,
+      0.46,
+      0.03
+     ]
+    },
+    {
+     "name": "type_avis",
+     "value": "prolongation",
+     "raw": "Prolongation",
+     "confidence": 0.98,
+     "bbox": [
+      0.25,
+      0.17,
+      0.19,
+      0.02
+     ]
+    }
+   ]
+  },
+  {
+   "filename": "AAT_012.jpg",
+   "order": 29,
+   "mode_saisie": "manuscrit",
+   "doc_status": "a_verifier",
+   "auto_status": "a_verifier",
+   "doc_status_reason": "Champ obligatoire illisible : NIR",
+   "min_confidence": 0.1,
+   "read_seconds": 21.6,
+   "fields": [
+    {
+     "name": "accident_tiers",
+     "value": "non",
+     "raw": "",
+     "confidence": 1.0,
+     "bbox": null
+    },
+    {
+     "name": "date_debut",
+     "value": "2026-06-20",
+     "raw": "20.06.2026",
+     "confidence": 1.0,
+     "bbox": [
+      0.488,
+      0.302,
+      0.153,
+      0.015
+     ]
+    },
+    {
+     "name": "date_fin",
+     "value": "2026-07-05",
+     "raw": "05.07.2026",
+     "confidence": 1.0,
+     "bbox": [
+      0.486,
+      0.939,
+      0.15,
+      0.014
+     ]
+    },
+    {
+     "name": "date_prescription",
+     "value": "2026-06-20",
+     "raw": "20.06.2026",
+     "confidence": 1.0,
+     "bbox": [
+      0.449,
+      0.869,
+      0.18,
+      0.016
+     ]
+    },
+    {
+     "name": "employeur",
+     "value": "ATELIERS LEBRUN",
+     "raw": "ATELIERS LEBRUN 88 bd Gambetta, 59000 Lille",
+     "confidence": 0.95,
+     "bbox": [
+      0.19,
+      0.76,
+      0.58,
+      0.02
+     ]
+    },
+    {
+     "name": "medecin",
+     "value": "Dr Karim BENALI",
+     "raw": "Dr Karim BENALI",
+     "confidence": 1.0,
+     "bbox": [
+      0.15,
+      0.541,
+      0.2,
+      0.02
+     ]
+    },
+    {
+     "name": "medecin_rpps",
+     "value": "10576615654",
+     "raw": "10576615654",
+     "confidence": 1.0,
+     "bbox": [
+      0.15,
+      0.575,
+      0.2,
+      0.016
+     ]
+    },
+    {
+     "name": "mode_saisie",
+     "value": "manuscrit",
+     "raw": "Le nom, le prénom et les dates sont écrits à la main",
+     "confidence": 0.6,
+     "bbox": null
+    },
+    {
+     "name": "nir",
+     "value": null,
+     "raw": null,
+     "confidence": 0.1,
+     "bbox": [
+      0.216,
+      0.615,
+      0.218,
+      0.019
+     ]
+    },
+    {
+     "name": "nom",
+     "value": "PETIT",
+     "raw": "PETIT",
+     "confidence": 1.0,
+     "bbox": [
+      0.23,
+      0.514,
+      0.19,
+      0.018
+     ]
+    },
+    {
+     "name": "prenom",
+     "value": "ANAIS",
+     "raw": "ANAiS",
+     "confidence": 1.0,
+     "bbox": [
+      0.228,
+      0.572,
+      0.135,
+      0.02
+     ]
+    },
+    {
+     "name": "signature_medecin",
+     "value": "oui",
+     "raw": "signature manuscrite présente",
+     "confidence": 1.0,
+     "bbox": [
+      0.413,
+      0.588,
+      0.132,
+      0.033
+     ]
+    },
+    {
+     "name": "sorties",
+     "value": "autorisees",
+     "raw": "autorisées",
+     "confidence": 1.0,
+     "bbox": [
+      0.248,
+      0.374,
+      0.06,
+      0.016
+     ]
+    },
+    {
+     "name": "sorties_sans_restriction_a_partir",
+     "value": "2026-06-21",
+     "raw": "21.06.2026",
+     "confidence": 1.0,
+     "bbox": [
+      0.491,
+      0.441,
+      0.046,
+      0.015
+     ]
+    },
+    {
+     "name": "temps_partiel_therapeutique",
+     "value": "oui",
+     "raw": "Reprise à temps partiel pour motif thérapeutique",
+     "confidence": 1.0,
+     "bbox": null
+    },
+    {
+     "name": "type_avis",
+     "value": "initial",
+     "raw": "Initial",
+     "confidence": 1.0,
+     "bbox": [
+      0.325,
+      0.337,
+      0.09,
+      0.023
+     ]
+    }
+   ]
+  },
+  {
+   "filename": "AAT_032.jpg",
+   "order": 30,
+   "mode_saisie": "manuscrit",
+   "doc_status": "bloquant",
+   "auto_status": "bloquant",
+   "doc_status_reason": "Date de fin antérieure à la date de début",
+   "min_confidence": 0.1,
+   "read_seconds": 19.9,
+   "fields": [
+    {
+     "name": "accident_tiers",
+     "value": "non",
+     "raw": null,
+     "confidence": 1.0,
+     "bbox": null
+    },
+    {
+     "name": "date_debut",
+     "value": "2026-07-20",
+     "raw": "20.07.2026",
+     "confidence": 1.0,
+     "bbox": [
+      0.31,
+      0.71,
+      0.08,
+      0.012
+     ]
+    },
+    {
+     "name": "date_fin",
+     "value": "2026-07-17",
+     "raw": "17.07.2026",
+     "confidence": 1.0,
+     "bbox": [
+      0.29,
+      0.824,
+      0.08,
+      0.012
+     ]
+    },
+    {
+     "name": "date_prescription",
+     "value": "2026-07-19",
+     "raw": "19.07.2026",
+     "confidence": 1.0,
+     "bbox": [
+      0.33,
+      0.647,
+      0.09,
+      0.018
+     ]
+    },
+    {
+     "name": "employeur",
+     "value": "BOULANGERIE DU MIDI",
+     "raw": "BOULANGERIE DU MIDI",
+     "confidence": 1.0,
+     "bbox": [
+      0.3,
+      0.591,
+      0.16,
+      0.018
+     ]
+    },
+    {
+     "name": "medecin",
+     "value": "Dr Karim BENALI",
+     "raw": "Dr Karim BENALI",
+     "confidence": 1.0,
+     "bbox": [
+      0.194,
+      0.7875,
+      0.1,
+      0.011
+     ]
+    },
+    {
+     "name": "medecin_rpps",
+     "value": "10229034944",
+     "raw": "10229034944",
+     "confidence": 1.0,
+     "bbox": [
+      0.245,
+      0.807,
+      0.09,
+      0.005
+     ]
+    },
+    {
+     "name": "mode_saisie",
+     "value": "manuscrit",
+     "raw": "NOM et dates manuscrits",
+     "confidence": 1.0,
+     "bbox": null
+    },
+    {
+     "name": "nir",
+     "value": null,
+     "raw": null,
+     "confidence": 0.1,
+     "bbox": [
+      0.41,
+      0.495,
+      0.33,
+      0.025
+     ]
+    },
+    {
+     "name": "nom",
+     "value": "CLEMNT",
+     "raw": "CLEMNT",
+     "confidence": 1.0,
+     "bbox": [
+      0.2,
+      0.48,
+      0.18,
+      0.025
+     ]
+    },
+    {
+     "name": "prenom",
+     "value": "GABRIEL",
+     "raw": "GABRIEL",
+     "confidence": 1.0,
+     "bbox": [
+      0.22,
+      0.606,
+      0.1,
+      0.013
+     ]
+    },
+    {
+     "name": "signature_medecin",
+     "value": "oui",
+     "raw": "signature présente",
+     "confidence": 1.0,
+     "bbox": [
+      0.14,
+      0.83,
+      0.4,
+      0.11
+     ]
+    },
+    {
+     "name": "sorties",
+     "value": "autorisees",
+     "raw": "autorisées",
+     "confidence": 1.0,
+     "bbox": [
+      0.16,
+      0.732,
+      0.05,
+      0.01
+     ]
+    },
+    {
+     "name": "sorties_sans_restriction_a_partir",
+     "value": "2026-07-23",
+     "raw": "23.07.2026",
+     "confidence": 1.0,
+     "bbox": [
+      0.685,
+      0.755,
+      0.07,
+      0.01
+     ]
+    },
+    {
+     "name": "temps_partiel_therapeutique",
+     "value": "non",
+     "raw": null,
+     "confidence": 1.0,
+     "bbox": null
+    },
+    {
+     "name": "type_avis",
+     "value": "initial",
+     "raw": "Initial",
+     "confidence": 1.0,
+     "bbox": [
+      0.28,
+      0.42,
+      0.1,
+      0.02
+     ]
+    }
+   ]
+  },
+  {
+   "filename": "AAT_034.jpg",
+   "order": 31,
+   "mode_saisie": "imprime",
+   "doc_status": "valide",
+   "auto_status": "valide",
+   "doc_status_reason": "",
+   "min_confidence": 0.95,
+   "read_seconds": 21.1,
+   "fields": [
+    {
+     "name": "accident_tiers",
+     "value": "non",
+     "raw": "non coché",
+     "confidence": 1.0,
+     "bbox": null
+    },
+    {
+     "name": "date_debut",
+     "value": "2026-08-01",
+     "raw": "01/08/2026",
+     "confidence": 1.0,
+     "bbox": [
+      0.09,
+      0.48,
+      0.17,
+      0.03
+     ]
+    },
+    {
+     "name": "date_fin",
+     "value": "2026-08-16",
+     "raw": "16/08/2026",
+     "confidence": 1.0,
+     "bbox": [
+      0.15,
+      0.86,
+      0.14,
+      0.03
+     ]
+    },
+    {
+     "name": "date_prescription",
+     "value": "2026-08-01",
+     "raw": "01/08/2026",
+     "confidence": 1.0,
+     "bbox": [
+      0.16,
+      0.3,
+      0.13,
+      0.03
+     ]
+    },
+    {
+     "name": "employeur",
+     "value": "SUPER MARCHE DES HALLES",
+     "raw": "SUPER MARCHE DES HALLES 3 place du Marché, 44000 Nantes",
+     "confidence": 0.95,
+     "bbox": [
+      0.27,
+      0.24,
+      0.73,
+      0.03
+     ]
+    },
+    {
+     "name": "medecin",
+     "value": "Dr Karim BENALI",
+     "raw": "Dr Karim BENALI",
+     "confidence": 1.0,
+     "bbox": [
+      0.06,
+      0.54,
+      0.19,
+      0.04
+     ]
+    },
+    {
+     "name": "medecin_rpps",
+     "value": "10762120216",
+     "raw": "10762120216",
+     "confidence": 1.0,
+     "bbox": [
+      0.05,
+      0.57,
+      0.19,
+      0.04
+     ]
+    },
+    {
+     "name": "mode_saisie",
+     "value": "imprime",
+     "raw": "saisie machine",
+     "confidence": 1.0,
+     "bbox": null
+    },
+    {
+     "name": "nir",
+     "value": "173027598646828",
+     "raw": "173027598646828",
+     "confidence": 1.0,
+     "bbox": [
+      0.15,
+      0.19,
+      0.7,
+      0.04
+     ]
+    },
+    {
+     "name": "nom",
+     "value": "LEFEVRE",
+     "raw": "LEFEVRE",
+     "confidence": 1.0,
+     "bbox": [
+      0.22,
+      0.17,
+      0.2,
+      0.03
+     ]
+    },
+    {
+     "name": "prenom",
+     "value": "JULES",
+     "raw": "JULES",
+     "confidence": 1.0,
+     "bbox": [
+      0.07,
+      0.51,
+      0.12,
+      0.04
+     ]
+    },
+    {
+     "name": "signature_medecin",
+     "value": "oui",
+     "raw": "signature présente",
+     "confidence": 1.0,
+     "bbox": [
+      0.05,
+      0.59,
+      0.25,
+      0.05
+     ]
+    },
+    {
+     "name": "sorties",
+     "value": "autorisees",
+     "raw": "autorisées",
+     "confidence": 1.0,
+     "bbox": [
+      0.1,
+      0.43,
+      0.17,
+      0.03
+     ]
+    },
+    {
+     "name": "sorties_sans_restriction_a_partir",
+     "value": null,
+     "raw": null,
+     "confidence": 1.0,
+     "bbox": null
+    },
+    {
+     "name": "temps_partiel_therapeutique",
+     "value": "non",
+     "raw": "non coché",
+     "confidence": 1.0,
+     "bbox": null
+    },
+    {
+     "name": "type_avis",
+     "value": "initial",
+     "raw": "Initial",
+     "confidence": 1.0,
+     "bbox": [
+      0.13,
+      0.1,
+      0.18,
+      0.03
+     ]
+    }
+   ]
+  },
+  {
+   "filename": "AAT_031.jpg",
+   "order": 32,
+   "mode_saisie": "imprime",
+   "doc_status": "bloquant",
+   "auto_status": "bloquant",
+   "doc_status_reason": "Date de début antérieure à la date de prescription",
+   "min_confidence": 0.93,
+   "read_seconds": 20.0,
+   "fields": [
+    {
+     "name": "accident_tiers",
+     "value": "non",
+     "raw": "Arrêt en rapport avec un accident causé par un tiers",
+     "confidence": 1.0,
+     "bbox": null
+    },
+    {
+     "name": "date_debut",
+     "value": "2026-07-24",
+     "raw": "24/07/2026",
+     "confidence": 1.0,
+     "bbox": [
+      0.23,
+      0.325,
+      0.1,
+      0.02
+     ]
+    },
+    {
+     "name": "date_fin",
+     "value": "2026-07-31",
+     "raw": "31/07/2026",
+     "confidence": 1.0,
+     "bbox": [
+      0.38,
+      0.325,
+      0.1,
+      0.02
+     ]
+    },
+    {
+     "name": "date_prescription",
+     "value": "2026-07-27",
+     "raw": "27/07/2026",
+     "confidence": 1.0,
+     "bbox": [
+      0.16,
+      0.29,
+      0.1,
+      0.02
+     ]
+    },
+    {
+     "name": "employeur",
+     "value": "CABINET ARNAUD & FILS",
+     "raw": "CABINET ARNAUD & FILS 27 rue Paradis, 13000 Marseille",
+     "confidence": 1.0,
+     "bbox": [
+      0.15,
+      0.225,
+      0.54,
+      0.02
+     ]
+    },
+    {
+     "name": "medecin",
+     "value": "Dr Claire FABRE",
+     "raw": "Dr Claire FABRE",
+     "confidence": 1.0,
+     "bbox": [
+      0.05,
+      0.535,
+      0.13,
+      0.02
+     ]
+    },
+    {
+     "name": "medecin_rpps",
+     "value": "10544471324",
+     "raw": "10544471324",
+     "confidence": 1.0,
+     "bbox": [
+      0.09,
+      0.59,
+      0.15,
+      0.02
+     ]
+    },
+    {
+     "name": "mode_saisie",
+     "value": "imprime",
+     "raw": "Données saisies numériquement",
+     "confidence": 1.0,
+     "bbox": null
+    },
+    {
+     "name": "nir",
+     "value": "177019994327668",
+     "raw": "177019994327668",
+     "confidence": 0.93,
+     "bbox": [
+      0.13,
+      0.185,
+      0.48,
+      0.025
+     ]
+    },
+    {
+     "name": "nom",
+     "value": "DUPONT",
+     "raw": "DUPONT",
+     "confidence": 1.0,
+     "bbox": [
+      0.1,
+      0.16,
+      0.09,
+      0.02
+     ]
+    },
+    {
+     "name": "prenom",
+     "value": "JULES",
+     "raw": "JULES",
+     "confidence": 1.0,
+     "bbox": [
+      0.36,
+      0.16,
+      0.07,
+      0.02
+     ]
+    },
+    {
+     "name": "signature_medecin",
+     "value": "oui",
+     "raw": "[signature visible]",
+     "confidence": 1.0,
+     "bbox": [
+      0.38,
+      0.56,
+      0.12,
+      0.05
+     ]
+    },
+    {
+     "name": "sorties",
+     "value": "autorisees",
+     "raw": "autorisées",
+     "confidence": 1.0,
+     "bbox": [
+      0.16,
+      0.355,
+      0.03,
+      0.015
+     ]
+    },
+    {
+     "name": "sorties_sans_restriction_a_partir",
+     "value": null,
+     "raw": null,
+     "confidence": 1.0,
+     "bbox": null
+    },
+    {
+     "name": "temps_partiel_therapeutique",
+     "value": "non",
+     "raw": "Reprise à temps partiel pour motif thérapeutique",
+     "confidence": 1.0,
+     "bbox": null
+    },
+    {
+     "name": "type_avis",
+     "value": "initial",
+     "raw": "Initial",
+     "confidence": 1.0,
+     "bbox": [
+      0.12,
+      0.115,
+      0.11,
+      0.02
+     ]
+    }
+   ]
+  },
+  {
+   "filename": "AAT_023.jpg",
+   "order": 33,
+   "mode_saisie": "imprime",
+   "doc_status": "valide",
+   "auto_status": "valide",
+   "doc_status_reason": "",
+   "min_confidence": 0.95,
+   "read_seconds": 20.0,
+   "fields": [
+    {
+     "name": "accident_tiers",
+     "value": "non",
+     "raw": "Arrêt en rapport avec un accident causé par un tiers (non coché)",
+     "confidence": 1.0,
+     "bbox": null
+    },
+    {
+     "name": "date_debut",
+     "value": "2026-08-12",
+     "raw": "12/08/2026",
+     "confidence": 1.0,
+     "bbox": [
+      0.17,
+      0.3,
+      0.08,
+      0.015
+     ]
+    },
+    {
+     "name": "date_fin",
+     "value": "2026-09-02",
+     "raw": "02/09/2026",
+     "confidence": 1.0,
+     "bbox": [
+      0.38,
+      0.31,
+      0.08,
+      0.015
+     ]
+    },
+    {
+     "name": "date_prescription",
+     "value": "2026-08-12",
+     "raw": "12/08/2026",
+     "confidence": 1.0,
+     "bbox": [
+      0.17,
+      0.28,
+      0.08,
+      0.015
+     ]
+    },
+    {
+     "name": "employeur",
+     "value": "CLINIQUE DES ACACIAS",
+     "raw": "CLINIQUE DES ACACIAS 4 av. Foch, 31000 Toulouse",
+     "confidence": 0.95,
+     "bbox": [
+      0.14,
+      0.22,
+      0.44,
+      0.015
+     ]
+    },
+    {
+     "name": "medecin",
+     "value": "Dr Karim BENALI",
+     "raw": "Dr Karim BENALI",
+     "confidence": 1.0,
+     "bbox": [
+      0.12,
+      0.54,
+      0.15,
+      0.02
+     ]
+    },
+    {
+     "name": "medecin_rpps",
+     "value": "10547935646",
+     "raw": "10547935646",
+     "confidence": 1.0,
+     "bbox": [
+      0.12,
+      0.58,
+      0.12,
+      0.015
+     ]
+    },
+    {
+     "name": "mode_saisie",
+     "value": "imprime",
+     "raw": "Inscrits et dates imprimés",
+     "confidence": 1.0,
+     "bbox": null
+    },
+    {
+     "name": "nir",
+     "value": "270055949132281",
+     "raw": "270055949132281",
+     "confidence": 0.99,
+     "bbox": [
+      0.14,
+      0.2,
+      0.36,
+      0.02
+     ]
+    },
+    {
+     "name": "nom",
+     "value": "MORIN",
+     "raw": "MORIN",
+     "confidence": 1.0,
+     "bbox": [
+      0.14,
+      0.15,
+      0.08,
+      0.015
+     ]
+    },
+    {
+     "name": "prenom",
+     "value": "ZOÉ",
+     "raw": "ZOÉ",
+     "confidence": 1.0,
+     "bbox": [
+      0.37,
+      0.17,
+      0.04,
+      0.015
+     ]
+    },
+    {
+     "name": "signature_medecin",
+     "value": "oui",
+     "raw": "Signature manuscrite présente",
+     "confidence": 1.0,
+     "bbox": [
+      0.38,
+      0.62,
+      0.12,
+      0.04
+     ]
+    },
+    {
+     "name": "sorties",
+     "value": "autorisees",
+     "raw": "autorisées",
+     "confidence": 1.0,
+     "bbox": [
+      0.24,
+      0.35,
+      0.1,
+      0.015
+     ]
+    },
+    {
+     "name": "sorties_sans_restriction_a_partir",
+     "value": null,
+     "raw": null,
+     "confidence": 1.0,
+     "bbox": null
+    },
+    {
+     "name": "temps_partiel_therapeutique",
+     "value": "non",
+     "raw": "Reprise à temps partiel pour motif thérapeutique (non coché)",
+     "confidence": 1.0,
+     "bbox": null
+    },
+    {
+     "name": "type_avis",
+     "value": "initial",
+     "raw": "Initial",
+     "confidence": 1.0,
+     "bbox": [
+      0.19,
+      0.11,
+      0.23,
+      0.02
+     ]
+    }
+   ]
+  },
+  {
+   "filename": "AAT_030.jpg",
+   "order": 34,
+   "mode_saisie": "imprime",
+   "doc_status": "valide",
+   "auto_status": "valide",
+   "doc_status_reason": "",
+   "min_confidence": 0.9,
+   "read_seconds": 21.4,
+   "fields": [
+    {
+     "name": "accident_tiers",
+     "value": "non",
+     "raw": "[ ] Arrêt en rapport avec un accident causé par un tiers",
+     "confidence": 1.0,
+     "bbox": null
+    },
+    {
+     "name": "date_debut",
+     "value": "2026-07-19",
+     "raw": "19/07/2026",
+     "confidence": 1.0,
+     "bbox": [
+      0.19,
+      0.372,
+      0.13,
+      0.02
+     ]
+    },
+    {
+     "name": "date_fin",
+     "value": "2026-08-03",
+     "raw": "03/08/2026",
+     "confidence": 1.0,
+     "bbox": [
+      0.46,
+      0.372,
+      0.14,
+      0.02
+     ]
+    },
+    {
+     "name": "date_prescription",
+     "value": "2026-07-19",
+     "raw": "19/07/2026",
+     "confidence": 1.0,
+     "bbox": [
+      0.19,
+      0.352,
+      0.14,
+      0.019
+     ]
+    },
+    {
+     "name": "employeur",
+     "value": "TRANSPORTS ROCHE SAS 2A des Pins, 69800 Saint-Priest",
+     "raw": "TRANSPORTS ROCHE SAS 2A des Pins, 69800 Saint-Priest",
+     "confidence": 1.0,
+     "bbox": [
+      0.11,
+      0.305,
+      0.55,
+      0.018
+     ]
+    },
+    {
+     "name": "medecin",
+     "value": "Dr Marc VIDAL",
+     "raw": "Dr Marc VIDAL",
+     "confidence": 1.0,
+     "bbox": [
+      0.14,
+      0.56,
+      0.62,
+      0.06
+     ]
+    },
+    {
+     "name": "medecin_rpps",
+     "value": "100006762676",
+     "raw": "100006762676",
+     "confidence": 1.0,
+     "bbox": [
+      0.14,
+      0.56,
+      0.62,
+      0.06
+     ]
+    },
+    {
+     "name": "mode_saisie",
+     "value": "imprime",
+     "raw": "Identifiants et dates imprimés/numériques",
+     "confidence": 1.0,
+     "bbox": null
+    },
+    {
+     "name": "nir",
+     "value": "278046935926327",
+     "raw": "278046935926327",
+     "confidence": 0.98,
+     "bbox": [
+      0.11,
+      0.275,
+      0.38,
+      0.023
+     ]
+    },
+    {
+     "name": "nom",
+     "value": "FRANCOIS",
+     "raw": "FRANCOIS",
+     "confidence": 1.0,
+     "bbox": [
+      0.19,
+      0.242,
+      0.17,
+      0.016
+     ]
+    },
+    {
+     "name": "prenom",
+     "value": "EMMA",
+     "raw": "EMMA",
+     "confidence": 1.0,
+     "bbox": [
+      0.39,
+      0.242,
+      0.12,
+      0.016
+     ]
+    },
+    {
+     "name": "signature_medecin",
+     "value": "oui",
+     "raw": "Signature présente (tracé ondulé)",
+     "confidence": 1.0,
+     "bbox": [
+      0.19,
+      0.585,
+      0.43,
+      0.07
+     ]
+    },
+    {
+     "name": "sorties",
+     "value": "non_autorisees",
+     "raw": "non autorisées",
+     "confidence": 1.0,
+     "bbox": [
+      0.42,
+      0.4,
+      0.09,
+      0.019
+     ]
+    },
+    {
+     "name": "sorties_sans_restriction_a_partir",
+     "value": null,
+     "raw": null,
+     "confidence": 0.9,
+     "bbox": null
+    },
+    {
+     "name": "temps_partiel_therapeutique",
+     "value": "non",
+     "raw": "[ ] Reprise à temps partiel pour motif thérapeutique",
+     "confidence": 1.0,
+     "bbox": null
+    },
+    {
+     "name": "type_avis",
+     "value": "initial",
+     "raw": "Initial",
+     "confidence": 1.0,
+     "bbox": [
+      0.19,
+      0.196,
+      0.13,
+      0.017
+     ]
+    }
+   ]
+  },
+  {
+   "filename": "AAT_001.jpg",
+   "order": 35,
+   "mode_saisie": "imprime",
+   "doc_status": "valide",
+   "auto_status": "valide",
+   "doc_status_reason": "",
+   "min_confidence": 1.0,
+   "read_seconds": 21.3,
+   "fields": [
+    {
+     "name": "accident_tiers",
+     "value": "non",
+     "raw": "Arrêt en rapport avec un accident causé par un tiers",
+     "confidence": 1.0,
+     "bbox": null
+    },
+    {
+     "name": "date_debut",
+     "value": "2026-08-21",
+     "raw": "21/08/2026",
+     "confidence": 1.0,
+     "bbox": [
+      0.25,
+      0.32,
+      0.12,
+      0.015
+     ]
+    },
+    {
+     "name": "date_fin",
+     "value": "2026-08-26",
+     "raw": "26/08/2026",
+     "confidence": 1.0,
+     "bbox": [
+      0.59,
+      0.32,
+      0.11,
+      0.015
+     ]
+    },
+    {
+     "name": "date_prescription",
+     "value": "2026-08-21",
+     "raw": "21/08/2026",
+     "confidence": 1.0,
+     "bbox": [
+      0.23,
+      0.285,
+      0.12,
+      0.015
+     ]
+    },
+    {
+     "name": "employeur",
+     "value": "CABINET ARNAUD & FILS",
+     "raw": "CABINET ARNAUD & FILS 27 rue Paradis, 13006 Marseille",
+     "confidence": 1.0,
+     "bbox": [
+      0.23,
+      0.242,
+      0.53,
+      0.015
+     ]
+    },
+    {
+     "name": "medecin",
+     "value": "Dr Anne LE GALL",
+     "raw": "Dr Anne LE GALL",
+     "confidence": 1.0,
+     "bbox": [
+      0.09,
+      0.46,
+      0.17,
+      0.02
+     ]
+    },
+    {
+     "name": "medecin_rpps",
+     "value": "10310341316",
+     "raw": "10310341316",
+     "confidence": 1.0,
+     "bbox": [
+      0.16,
+      0.543,
+      0.1,
+      0.012
+     ]
+    },
+    {
+     "name": "mode_saisie",
+     "value": "imprime",
+     "raw": "Champs saisis et imprimés",
+     "confidence": 1.0,
+     "bbox": null
+    },
+    {
+     "name": "nir",
+     "value": "196026956630193",
+     "raw": "196026956630193",
+     "confidence": 1.0,
+     "bbox": [
+      0.32,
+      0.19,
+      0.29,
+      0.02
+     ]
+    },
+    {
+     "name": "nom",
+     "value": "LOPEZ",
+     "raw": "LOPEZ",
+     "confidence": 1.0,
+     "bbox": [
+      0.23,
+      0.16,
+      0.14,
+      0.015
+     ]
+    },
+    {
+     "name": "prenom",
+     "value": "RAPHAËL",
+     "raw": "RAPHAËL",
+     "confidence": 1.0,
+     "bbox": [
+      0.51,
+      0.151,
+      0.15,
+      0.018
+     ]
+    },
+    {
+     "name": "signature_medecin",
+     "value": "oui",
+     "raw": "Date et signature du praticien : 21/08/2026 [signature visible]",
+     "confidence": 1.0,
+     "bbox": [
+      0.37,
+      0.55,
+      0.22,
+      0.03
+     ]
+    },
+    {
+     "name": "sorties",
+     "value": "autorisees",
+     "raw": "autorisées",
+     "confidence": 1.0,
+     "bbox": [
+      0.25,
+      0.36,
+      0.04,
+      0.015
+     ]
+    },
+    {
+     "name": "sorties_sans_restriction_a_partir",
+     "value": null,
+     "raw": null,
+     "confidence": 1.0,
+     "bbox": null
+    },
+    {
+     "name": "temps_partiel_therapeutique",
+     "value": "non",
+     "raw": "Reprise à temps partiel pour motif thérapeutique",
+     "confidence": 1.0,
+     "bbox": null
+    },
+    {
+     "name": "type_avis",
+     "value": "prolongation",
+     "raw": "Prolongation",
+     "confidence": 1.0,
+     "bbox": [
+      0.49,
+      0.094,
+      0.04,
+      0.012
+     ]
+    }
+   ]
+  },
+  {
+   "filename": "AAT_048.jpg",
+   "order": 36,
+   "mode_saisie": "imprime",
+   "doc_status": "valide",
+   "auto_status": "valide",
+   "doc_status_reason": "",
+   "min_confidence": 0.95,
+   "read_seconds": 21.9,
+   "fields": [
+    {
+     "name": "accident_tiers",
+     "value": "non",
+     "raw": null,
+     "confidence": 0.95,
+     "bbox": null
+    },
+    {
+     "name": "date_debut",
+     "value": "2026-08-10",
+     "raw": "10/08/2026",
+     "confidence": 1.0,
+     "bbox": [
+      0.19,
+      0.34,
+      0.088,
+      0.013
+     ]
+    },
+    {
+     "name": "date_fin",
+     "value": "2026-08-12",
+     "raw": "12/08/2026",
+     "confidence": 1.0,
+     "bbox": [
+      0.4,
+      0.34,
+      0.088,
+      0.013
+     ]
+    },
+    {
+     "name": "date_prescription",
+     "value": "2026-08-09",
+     "raw": "09/08/2026",
+     "confidence": 1.0,
+     "bbox": [
+      0.4,
+      0.309,
+      0.088,
+      0.013
+     ]
+    },
+    {
+     "name": "employeur",
+     "value": "CABINET ARNAUD & FILS",
+     "raw": "CABINET ARNAUD & FILS",
+     "confidence": 0.95,
+     "bbox": [
+      0.29,
+      0.257,
+      0.548,
+      0.013
+     ]
+    },
+    {
+     "name": "medecin",
+     "value": "Dr Sophie MARCHAND",
+     "raw": "Dr Sophie MARCHAND",
+     "confidence": 1.0,
+     "bbox": [
+      0.065,
+      0.549,
+      0.189,
+      0.015
+     ]
+    },
+    {
+     "name": "medecin_rpps",
+     "value": "10777252287",
+     "raw": "10777252287",
+     "confidence": 1.0,
+     "bbox": [
+      0.14,
+      0.59,
+      0.083,
+      0.013
+     ]
+    },
+    {
+     "name": "mode_saisie",
+     "value": "imprime",
+     "raw": null,
+     "confidence": 1.0,
+     "bbox": null
+    },
+    {
+     "name": "nir",
+     "value": "186105951256410",
+     "raw": "186105951256410",
+     "confidence": 1.0,
+     "bbox": [
+      0.16,
+      0.216,
+      0.517,
+      0.023
+     ]
+    },
+    {
+     "name": "nom",
+     "value": "GIRARD",
+     "raw": "GIRARD",
+     "confidence": 1.0,
+     "bbox": [
+      0.1,
+      0.162,
+      0.245,
+      0.013
+     ]
+    },
+    {
+     "name": "prenom",
+     "value": "GABRIEL",
+     "raw": "GABRIEL",
+     "confidence": 1.0,
+     "bbox": [
+      0.39,
+      0.185,
+      0.128,
+      0.012
+     ]
+    },
+    {
+     "name": "signature_medecin",
+     "value": "oui",
+     "raw": null,
+     "confidence": 1.0,
+     "bbox": [
+      0.395,
+      0.605,
+      0.083,
+      0.033
+     ]
+    },
+    {
+     "name": "sorties",
+     "value": "non_autorisees",
+     "raw": "non autorisées",
+     "confidence": 1.0,
+     "bbox": [
+      0.22,
+      0.372,
+      0.03,
+      0.012
+     ]
+    },
+    {
+     "name": "sorties_sans_restriction_a_partir",
+     "value": null,
+     "raw": null,
+     "confidence": 0.95,
+     "bbox": null
+    },
+    {
+     "name": "temps_partiel_therapeutique",
+     "value": "oui",
+     "raw": "Reprise à temps partiel pour motif thérapeutique",
+     "confidence": 1.0,
+     "bbox": [
+      0.065,
+      0.441,
+      0.02,
+      0.015
+     ]
+    },
+    {
+     "name": "type_avis",
+     "value": "prolongation",
+     "raw": "Prolongation",
+     "confidence": 0.95,
+     "bbox": [
+      0.22,
+      0.12,
+      0.03,
+      0.01
+     ]
+    }
+   ]
+  },
+  {
+   "filename": "AAT_009.jpg",
+   "order": 37,
+   "mode_saisie": "imprime",
+   "doc_status": "valide",
+   "auto_status": "valide",
+   "doc_status_reason": "",
+   "min_confidence": 0.95,
+   "read_seconds": 21.7,
+   "fields": [
+    {
+     "name": "accident_tiers",
+     "value": "non",
+     "raw": "case vide",
+     "confidence": 1.0,
+     "bbox": null
+    },
+    {
+     "name": "date_debut",
+     "value": "2026-06-01",
+     "raw": "01/06/2026",
+     "confidence": 1.0,
+     "bbox": [
+      0.18,
+      0.35,
+      0.15,
+      0.016
+     ]
+    },
+    {
+     "name": "date_fin",
+     "value": "2026-06-22",
+     "raw": "22/06/2026",
+     "confidence": 1.0,
+     "bbox": [
+      0.4,
+      0.35,
+      0.15,
+      0.016
+     ]
+    },
+    {
+     "name": "date_prescription",
+     "value": "2026-06-01",
+     "raw": "01/06/2026",
+     "confidence": 1.0,
+     "bbox": [
+      0.18,
+      0.32,
+      0.15,
+      0.016
+     ]
+    },
+    {
+     "name": "employeur",
+     "value": "MENUISERIE VERT BOIS — lieu-dit Le Moulin, 35510 Cesson",
+     "raw": "MENUISERIE VERT BOIS — lieu-dit Le Moulin, 35510 Cesson",
+     "confidence": 0.95,
+     "bbox": [
+      0.19,
+      0.25,
+      0.55,
+      0.015
+     ]
+    },
+    {
+     "name": "medecin",
+     "value": "Dr Anne LE GALL",
+     "raw": "Dr Anne LE GALL",
+     "confidence": 1.0,
+     "bbox": [
+      0.05,
+      0.56,
+      0.24,
+      0.02
+     ]
+    },
+    {
+     "name": "medecin_rpps",
+     "value": "10071545168",
+     "raw": "10071545168",
+     "confidence": 1.0,
+     "bbox": [
+      0.16,
+      0.61,
+      0.14,
+      0.016
+     ]
+    },
+    {
+     "name": "mode_saisie",
+     "value": "imprime",
+     "raw": "données saisies numériquement",
+     "confidence": 1.0,
+     "bbox": null
+    },
+    {
+     "name": "nir",
+     "value": "188124467996876",
+     "raw": "188124467996876",
+     "confidence": 1.0,
+     "bbox": [
+      0.15,
+      0.21,
+      0.44,
+      0.015
+     ]
+    },
+    {
+     "name": "nom",
+     "value": "SIMON",
+     "raw": "SIMON",
+     "confidence": 1.0,
+     "bbox": [
+      0.19,
+      0.16,
+      0.14,
+      0.015
+     ]
+    },
+    {
+     "name": "prenom",
+     "value": "JULES",
+     "raw": "JULES",
+     "confidence": 1.0,
+     "bbox": [
+      0.4,
+      0.16,
+      0.11,
+      0.015
+     ]
+    },
+    {
+     "name": "signature_medecin",
+     "value": "oui",
+     "raw": "signature présente",
+     "confidence": 1.0,
+     "bbox": [
+      0.15,
+      0.65,
+      0.36,
+      0.025
+     ]
+    },
+    {
+     "name": "sorties",
+     "value": "autorisees",
+     "raw": "autorisées",
+     "confidence": 1.0,
+     "bbox": [
+      0.17,
+      0.38,
+      0.05,
+      0.015
+     ]
+    },
+    {
+     "name": "sorties_sans_restriction_a_partir",
+     "value": null,
+     "raw": null,
+     "confidence": 1.0,
+     "bbox": null
+    },
+    {
+     "name": "temps_partiel_therapeutique",
+     "value": "non",
+     "raw": "case vide",
+     "confidence": 1.0,
+     "bbox": null
+    },
+    {
+     "name": "type_avis",
+     "value": "initial",
+     "raw": "Initial",
+     "confidence": 1.0,
+     "bbox": [
+      0.28,
+      0.13,
+      0.09,
+      0.016
+     ]
+    }
+   ]
+  },
+  {
+   "filename": "AAT_029.jpg",
+   "order": 38,
+   "mode_saisie": "imprime",
+   "doc_status": "valide",
+   "auto_status": "valide",
+   "doc_status_reason": "",
+   "min_confidence": 1.0,
+   "read_seconds": 21.0,
+   "fields": [
+    {
+     "name": "accident_tiers",
+     "value": "non",
+     "raw": "Arrêt en rapport avec un accident causé par un tiers (non coché)",
+     "confidence": 1.0,
+     "bbox": null
+    },
+    {
+     "name": "date_debut",
+     "value": "2026-09-18",
+     "raw": "18/09/2026",
+     "confidence": 1.0,
+     "bbox": [
+      0.313,
+      0.308,
+      0.097,
+      0.013
+     ]
+    },
+    {
+     "name": "date_fin",
+     "value": "2026-09-20",
+     "raw": "20/09/2026",
+     "confidence": 1.0,
+     "bbox": [
+      0.313,
+      0.32,
+      0.097,
+      0.012
+     ]
+    },
+    {
+     "name": "date_prescription",
+     "value": "2026-09-17",
+     "raw": "17/09/2026",
+     "confidence": 1.0,
+     "bbox": [
+      0.313,
+      0.511,
+      0.108,
+      0.017
+     ]
+    },
+    {
+     "name": "employeur",
+     "value": "ATELIERS LEBRUN 88 bd Gambetta, 59000 Lille",
+     "raw": "ATELIERS LEBRUN  88 bd Gambetta, 59000 Lille",
+     "confidence": 1.0,
+     "bbox": [
+      0.107,
+      0.245,
+      0.464,
+      0.02
+     ]
+    },
+    {
+     "name": "medecin",
+     "value": "Dr Claire FABRE",
+     "raw": "Dr Claire FABRE",
+     "confidence": 1.0,
+     "bbox": [
+      0.111,
+      0.529,
+      0.105,
+      0.013
+     ]
+    },
+    {
+     "name": "medecin_rpps",
+     "value": "10870593252",
+     "raw": "10870593252",
+     "confidence": 1.0,
+     "bbox": [
+      0.251,
+      0.552,
+      0.052,
+      0.009
+     ]
+    },
+    {
+     "name": "mode_saisie",
+     "value": "imprime",
+     "raw": "textes imprimés",
+     "confidence": 1.0,
+     "bbox": null
+    },
+    {
+     "name": "nir",
+     "value": "273086905823978",
+     "raw": "273086905823978",
+     "confidence": 1.0,
+     "bbox": [
+      0.176,
+      0.217,
+      0.324,
+      0.02
+     ]
+    },
+    {
+     "name": "nom",
+     "value": "BLANC",
+     "raw": "BLANC",
+     "confidence": 1.0,
+     "bbox": [
+      0.181,
+      0.202,
+      0.12,
+      0.018
+     ]
+    },
+    {
+     "name": "prenom",
+     "value": "CHLOÉ",
+     "raw": "CHLOÉ",
+     "confidence": 1.0,
+     "bbox": [
+      0.393,
+      0.176,
+      0.091,
+      0.018
+     ]
+    },
+    {
+     "name": "signature_medecin",
+     "value": "oui",
+     "raw": "Signature manuscrite présente",
+     "confidence": 1.0,
+     "bbox": [
+      0.313,
+      0.575,
+      0.09,
+      0.02
+     ]
+    },
+    {
+     "name": "sorties",
+     "value": "autorisees",
+     "raw": "X autorisées",
+     "confidence": 1.0,
+     "bbox": [
+      0.313,
+      0.364,
+      0.038,
+      0.012
+     ]
+    },
+    {
+     "name": "sorties_sans_restriction_a_partir",
+     "value": "2026-09-20",
+     "raw": "20/09/2026",
+     "confidence": 1.0,
+     "bbox": [
+      0.3,
+      0.389,
+      0.094,
+      0.012
+     ]
+    },
+    {
+     "name": "temps_partiel_therapeutique",
+     "value": "non",
+     "raw": "Reprise à temps partiel pour motif thérapeutique (non coché)",
+     "confidence": 1.0,
+     "bbox": null
+    },
+    {
+     "name": "type_avis",
+     "value": "initial",
+     "raw": "X Initial",
+     "confidence": 1.0,
+     "bbox": [
+      0.263,
+      0.113,
+      0.031,
+      0.018
+     ]
+    }
+   ]
+  },
+  {
+   "filename": "AAT_044.jpg",
+   "order": 39,
+   "mode_saisie": "imprime",
+   "doc_status": "valide",
+   "auto_status": "valide",
+   "doc_status_reason": "",
+   "min_confidence": 0.9,
+   "read_seconds": 22.0,
+   "fields": [
+    {
+     "name": "accident_tiers",
+     "value": "non",
+     "raw": "Arrêt en rapport avec un accident causé par un tiers",
+     "confidence": 1.0,
+     "bbox": null
+    },
+    {
+     "name": "date_debut",
+     "value": "2026-06-24",
+     "raw": "24/06/2026",
+     "confidence": 1.0,
+     "bbox": [
+      0.22,
+      0.37,
+      0.15,
+      0.01
+     ]
+    },
+    {
+     "name": "date_fin",
+     "value": "2026-07-01",
+     "raw": "01/07/2026",
+     "confidence": 1.0,
+     "bbox": [
+      0.48,
+      0.37,
+      0.15,
+      0.01
+     ]
+    },
+    {
+     "name": "date_prescription",
+     "value": "2026-06-24",
+     "raw": "24/06/2026",
+     "confidence": 1.0,
+     "bbox": [
+      0.22,
+      0.35,
+      0.15,
+      0.01
+     ]
+    },
+    {
+     "name": "employeur",
+     "value": "HOTEL LE BELVEDERE",
+     "raw": "HOTEL LE BELVEDERE 1 promenade du Lac, 74000 An...",
+     "confidence": 0.9,
+     "bbox": [
+      0.22,
+      0.29,
+      0.67,
+      0.01
+     ]
+    },
+    {
+     "name": "medecin",
+     "value": "Dr Sophie MARCHAND",
+     "raw": "Dr Sophie MARCHAND",
+     "confidence": 1.0,
+     "bbox": [
+      0.13,
+      0.52,
+      0.26,
+      0.01
+     ]
+    },
+    {
+     "name": "medecin_rpps",
+     "value": "10003691559",
+     "raw": "10003691559",
+     "confidence": 1.0,
+     "bbox": [
+      0.13,
+      0.58,
+      0.13,
+      0.01
+     ]
+    },
+    {
+     "name": "mode_saisie",
+     "value": "imprime",
+     "raw": "Nom, prénom et dates imprimés/saisis numériquement",
+     "confidence": 1.0,
+     "bbox": null
+    },
+    {
+     "name": "nir",
+     "value": "294063146912450",
+     "raw": "294063146912450",
+     "confidence": 0.99,
+     "bbox": [
+      0.22,
+      0.26,
+      0.48,
+      0.02
+     ]
+    },
+    {
+     "name": "nom",
+     "value": "BLANC",
+     "raw": "BLANC",
+     "confidence": 1.0,
+     "bbox": [
+      0.25,
+      0.24,
+      0.25,
+      0.02
+     ]
+    },
+    {
+     "name": "prenom",
+     "value": "EMMA",
+     "raw": "EMMA",
+     "confidence": 1.0,
+     "bbox": [
+      0.48,
+      0.24,
+      0.15,
+      0.02
+     ]
+    },
+    {
+     "name": "signature_medecin",
+     "value": "oui",
+     "raw": "Signature manuscrite",
+     "confidence": 1.0,
+     "bbox": [
+      0.39,
+      0.57,
+      0.14,
+      0.02
+     ]
+    },
+    {
+     "name": "sorties",
+     "value": "autorisees",
+     "raw": "autorisées",
+     "confidence": 1.0,
+     "bbox": [
+      0.22,
+      0.4,
+      0.23,
+      0.01
+     ]
+    },
+    {
+     "name": "sorties_sans_restriction_a_partir",
+     "value": null,
+     "raw": null,
+     "confidence": 1.0,
+     "bbox": null
+    },
+    {
+     "name": "temps_partiel_therapeutique",
+     "value": "non",
+     "raw": "Reprise à temps partiel pour motif thérapeutique",
+     "confidence": 1.0,
+     "bbox": null
+    },
+    {
+     "name": "type_avis",
+     "value": "initial",
+     "raw": "Initial",
+     "confidence": 1.0,
+     "bbox": [
+      0.11,
+      0.2,
+      0.11,
+      0.01
+     ]
+    }
+   ]
+  },
+  {
+   "filename": "AAT_024.jpg",
+   "order": 40,
+   "mode_saisie": "imprime",
+   "doc_status": "a_verifier",
+   "auto_status": "a_verifier",
+   "doc_status_reason": "NIR à relire : la clé ne correspond pas (confiance 85%) | Confiance insuffisante sur : NIR",
+   "min_confidence": 0.85,
+   "read_seconds": 22.1,
+   "fields": [
+    {
+     "name": "accident_tiers",
+     "value": "non",
+     "raw": "Arrêt en rapport avec un accident cause par un tiers",
+     "confidence": 0.99,
+     "bbox": null
+    },
+    {
+     "name": "date_debut",
+     "value": "2026-08-06",
+     "raw": "06/08/2026",
+     "confidence": 0.99,
+     "bbox": [
+      0.15,
+      0.31,
+      0.15,
+      0.03
+     ]
+    },
+    {
+     "name": "date_fin",
+     "value": "2026-08-21",
+     "raw": "21/08/2026",
+     "confidence": 0.99,
+     "bbox": [
+      0.37,
+      0.31,
+      0.12,
+      0.03
+     ]
+    },
+    {
+     "name": "date_prescription",
+     "value": "2026-08-06",
+     "raw": "06/08/2026",
+     "confidence": 0.99,
+     "bbox": [
+      0.13,
+      0.27,
+      0.15,
+      0.03
+     ]
+    },
+    {
+     "name": "employeur",
+     "value": "HOTEL LE BEAUJOLAIS",
+     "raw": "HOTEL LE BEAUJOLAIS",
+     "confidence": 0.9,
+     "bbox": [
+      0.06,
+      0.21,
+      0.43,
+      0.03
+     ]
+    },
+    {
+     "name": "medecin",
+     "value": "Dr Claire FABRE",
+     "raw": "Dr Claire FABRE",
+     "confidence": 0.98,
+     "bbox": [
+      0.06,
+      0.5,
+      0.55,
+      0.03
+     ]
+    },
+    {
+     "name": "medecin_rpps",
+     "value": "10461125457",
+     "raw": "10461125457",
+     "confidence": 0.98,
+     "bbox": [
+      0.06,
+      0.57,
+      0.25,
+      0.02
+     ]
+    },
+    {
+     "name": "mode_saisie",
+     "value": "imprime",
+     "raw": "Champs nom, prénom et dates dans police de caractères dactylographiée",
+     "confidence": 0.85,
+     "bbox": null
+    },
+    {
+     "name": "nir",
+     "value": "274751354026442",
+     "raw": "274751354026442",
+     "confidence": 0.85,
+     "bbox": [
+      0.06,
+      0.18,
+      0.46,
+      0.03
+     ]
+    },
+    {
+     "name": "nom",
+     "value": "Lefevre",
+     "raw": "Lefevre",
+     "confidence": 0.95,
+     "bbox": [
+      0.06,
+      0.15,
+      0.3,
+      0.04
+     ]
+    },
+    {
+     "name": "prenom",
+     "value": "Manon",
+     "raw": "Manon",
+     "confidence": 0.95,
+     "bbox": [
+      0.27,
+      0.15,
+      0.3,
+      0.03
+     ]
+    },
+    {
+     "name": "signature_medecin",
+     "value": "oui",
+     "raw": "Présence d'une signature",
+     "confidence": 1.0,
+     "bbox": [
+      0.29,
+      0.61,
+      0.25,
+      0.05
+     ]
+    },
+    {
+     "name": "sorties",
+     "value": "autorisees",
+     "raw": "autorisees",
+     "confidence": 0.99,
+     "bbox": [
+      0.11,
+      0.35,
+      0.13,
+      0.03
+     ]
+    },
+    {
+     "name": "sorties_sans_restriction_a_partir",
+     "value": null,
+     "raw": null,
+     "confidence": 0.99,
+     "bbox": null
+    },
+    {
+     "name": "temps_partiel_therapeutique",
+     "value": "non",
+     "raw": "Reprise à temps partiel pour motif thérapeutique",
+     "confidence": 0.99,
+     "bbox": null
+    },
+    {
+     "name": "type_avis",
+     "value": "initial",
+     "raw": "Initial",
+     "confidence": 0.98,
+     "bbox": [
+      0.12,
+      0.11,
+      0.24,
+      0.02
+     ]
+    }
+   ]
+  },
+  {
+   "filename": "AAT_022.jpg",
+   "order": 41,
+   "mode_saisie": "manuscrit",
+   "doc_status": "bloquant",
+   "auto_status": "bloquant",
+   "doc_status_reason": "Doublon de AAT_048",
+   "min_confidence": 0.9,
+   "read_seconds": 21.7,
+   "fields": [
+    {
+     "name": "accident_tiers",
+     "value": "non",
+     "raw": "Arrêt en rapport avec un accident causé par un tiers",
+     "confidence": 1.0,
+     "bbox": [
+      0.35,
+      0.4,
+      0.06,
+      0.03
+     ]
+    },
+    {
+     "name": "date_debut",
+     "value": "2026-08-10",
+     "raw": "10/08/26",
+     "confidence": 0.9,
+     "bbox": [
+      0.16,
+      0.33,
+      0.14,
+      0.03
+     ]
+    },
+    {
+     "name": "date_fin",
+     "value": "2026-08-12",
+     "raw": "12/08/26",
+     "confidence": 0.9,
+     "bbox": [
+      0.36,
+      0.33,
+      0.15,
+      0.03
+     ]
+    },
+    {
+     "name": "date_prescription",
+     "value": "2026-08-09",
+     "raw": "09/08/26",
+     "confidence": 0.95,
+     "bbox": [
+      0.16,
+      0.3,
+      0.14,
+      0.03
+     ]
+    },
+    {
+     "name": "employeur",
+     "value": "CABINET ARNAUD & FILS",
+     "raw": "CABINET ARNAUD & FILS",
+     "confidence": 0.9,
+     "bbox": [
+      0.11,
+      0.24,
+      0.49,
+      0.03
+     ]
+    },
+    {
+     "name": "medecin",
+     "value": "Dr Sophie MARCHAND",
+     "raw": "Dr Sophie MARCHAND",
+     "confidence": 1.0,
+     "bbox": [
+      0.06,
+      0.47,
+      0.26,
+      0.06
+     ]
+    },
+    {
+     "name": "medecin_rpps",
+     "value": "10777252287",
+     "raw": "10777252287",
+     "confidence": 1.0,
+     "bbox": [
+      0.07,
+      0.53,
+      0.14,
+      0.02
+     ]
+    },
+    {
+     "name": "mode_saisie",
+     "value": "manuscrit",
+     "raw": "Informations d'identification et dates manuscrites",
+     "confidence": 1.0,
+     "bbox": null
+    },
+    {
+     "name": "nir",
+     "value": "186105951256410",
+     "raw": "186105951256410",
+     "confidence": 0.99,
+     "bbox": [
+      0.17,
+      0.21,
+      0.31,
+      0.03
+     ]
+    },
+    {
+     "name": "nom",
+     "value": "GIRARD",
+     "raw": "Girard",
+     "confidence": 0.95,
+     "bbox": [
+      0.11,
+      0.19,
+      0.16,
+      0.03
+     ]
+    },
+    {
+     "name": "prenom",
+     "value": "Gabriel",
+     "raw": "Gabriel",
+     "confidence": 0.98,
+     "bbox": [
+      0.37,
+      0.19,
+      0.1,
+      0.03
+     ]
+    },
+    {
+     "name": "signature_medecin",
+     "value": "oui",
+     "raw": "Signature manuscrite présente",
+     "confidence": 1.0,
+     "bbox": [
+      0.4,
+      0.5,
+      0.15,
+      0.05
+     ]
+    },
+    {
+     "name": "sorties",
+     "value": "non_autorisees",
+     "raw": "non autorisées",
+     "confidence": 1.0,
+     "bbox": [
+      0.09,
+      0.36,
+      0.42,
+      0.03
+     ]
+    },
+    {
+     "name": "sorties_sans_restriction_a_partir",
+     "value": null,
+     "raw": null,
+     "confidence": 1.0,
+     "bbox": null
+    },
+    {
+     "name": "temps_partiel_therapeutique",
+     "value": "oui",
+     "raw": "Reprise à temps partiel pour motif thérapeutique",
+     "confidence": 1.0,
+     "bbox": [
+      0.06,
+      0.4,
+      0.34,
+      0.03
+     ]
+    },
+    {
+     "name": "type_avis",
+     "value": "prolongation",
+     "raw": "Prolongation",
+     "confidence": 0.98,
+     "bbox": [
+      0.21,
+      0.11,
+      0.15,
+      0.02
+     ]
+    }
+   ]
+  },
+  {
+   "filename": "AAT_033.jpg",
+   "order": 42,
+   "mode_saisie": "imprime",
+   "doc_status": "a_verifier",
+   "auto_status": "a_verifier",
+   "doc_status_reason": "NIR à relire : la clé ne correspond pas (confiance 100%)",
+   "min_confidence": 1.0,
+   "read_seconds": 21.5,
+   "fields": [
+    {
+     "name": "accident_tiers",
+     "value": "non",
+     "raw": "[ ] Arrêt en rapport avec un accident causé par un tiers",
+     "confidence": 1.0,
+     "bbox": null
+    },
+    {
+     "name": "date_debut",
+     "value": "2026-08-03",
+     "raw": "03/08/2026",
+     "confidence": 1.0,
+     "bbox": [
+      0.19,
+      0.188,
+      0.09,
+      0.01
+     ]
+    },
+    {
+     "name": "date_fin",
+     "value": "2026-08-10",
+     "raw": "10/08/2026",
+     "confidence": 1.0,
+     "bbox": [
+      0.63,
+      0.188,
+      0.09,
+      0.01
+     ]
+    },
+    {
+     "name": "date_prescription",
+     "value": "2026-08-03",
+     "raw": "03/08/2026",
+     "confidence": 1.0,
+     "bbox": [
+      0.15,
+      0.164,
+      0.07,
+      0.01
+     ]
+    },
+    {
+     "name": "employeur",
+     "value": "SUPER MARCHÉ DES HALLES 3 place du Marché, 44000 Nantes",
+     "raw": "SUPER MARCHÉ DES HALLES 3 place du Marché, 44000 Nantes",
+     "confidence": 1.0,
+     "bbox": [
+      0.11,
+      0.083,
+      0.31,
+      0.008
+     ]
+    },
+    {
+     "name": "medecin",
+     "value": "Dr Anne LE GALL",
+     "raw": "Dr Anne LE GALL",
+     "confidence": 1.0,
+     "bbox": [
+      0.6,
+      0.188,
+      0.02,
+      0.01
+     ]
+    },
+    {
+     "name": "medecin_rpps",
+     "value": "10926189141",
+     "raw": "10926189141",
+     "confidence": 1.0,
+     "bbox": [
+      0.13,
+      0.428,
+      0.09,
+      0.01
+     ]
+    },
+    {
+     "name": "mode_saisie",
+     "value": "imprime",
+     "raw": "Fiche à en-tête et en-tête \"Modèle de test\" sur fond blanc, texte uniforme",
+     "confidence": 1.0,
+     "bbox": null
+    },
+    {
+     "name": "nir",
+     "value": "102017567810403",
+     "raw": "102017567810403",
+     "confidence": 1.0,
+     "bbox": [
+      0.16,
+      0.068,
+      0.22,
+      0.01
+     ]
+    },
+    {
+     "name": "nom",
+     "value": "GAUTHIER",
+     "raw": "GAUTHIER",
+     "confidence": 1.0,
+     "bbox": [
+      0.09,
+      0.057,
+      0.08,
+      0.01
+     ]
+    },
+    {
+     "name": "prenom",
+     "value": "THÉO",
+     "raw": "THÉO",
+     "confidence": 1.0,
+     "bbox": null
+    },
+    {
+     "name": "signature_medecin",
+     "value": "oui",
+     "raw": "Signature présente",
+     "confidence": 1.0,
+     "bbox": [
+      0.15,
+      0.477,
+      0.06,
+      0.03
+     ]
+    },
+    {
+     "name": "sorties",
+     "value": "autorisees",
+     "raw": "X autorisées",
+     "confidence": 1.0,
+     "bbox": [
+      0.12,
+      0.237,
+      0.12,
+      0.01
+     ]
+    },
+    {
+     "name": "sorties_sans_restriction_a_partir",
+     "value": null,
+     "raw": null,
+     "confidence": 1.0,
+     "bbox": null
+    },
+    {
+     "name": "temps_partiel_therapeutique",
+     "value": "non",
+     "raw": "[ ] Reprise à temps partiel pour motif thérapeutique",
+     "confidence": 1.0,
+     "bbox": null
+    },
+    {
+     "name": "type_avis",
+     "value": "initial",
+     "raw": "Initial",
+     "confidence": 1.0,
+     "bbox": [
+      0.25,
+      0.045,
+      0.04,
+      0.015
+     ]
+    }
+   ]
+  },
+  {
+   "filename": "AAT_043.jpg",
+   "order": 43,
+   "mode_saisie": "imprime",
+   "doc_status": "valide",
+   "auto_status": "valide",
+   "doc_status_reason": "",
+   "min_confidence": 0.95,
+   "read_seconds": 22.0,
+   "fields": [
+    {
+     "name": "accident_tiers",
+     "value": "non",
+     "raw": "□ Arrêt en rapport avec un accident causé par un tiers",
+     "confidence": 1.0,
+     "bbox": null
+    },
+    {
+     "name": "date_debut",
+     "value": "2026-09-05",
+     "raw": "05/09/2026",
+     "confidence": 1.0,
+     "bbox": [
+      0.32,
+      0.34,
+      0.16,
+      0.02
+     ]
+    },
+    {
+     "name": "date_fin",
+     "value": "2026-09-20",
+     "raw": "20/09/2026",
+     "confidence": 1.0,
+     "bbox": [
+      0.42,
+      0.37,
+      0.16,
+      0.02
+     ]
+    },
+    {
+     "name": "date_prescription",
+     "value": "2026-09-05",
+     "raw": "05/09/2026",
+     "confidence": 1.0,
+     "bbox": [
+      0.22,
+      0.31,
+      0.18,
+      0.02
+     ]
+    },
+    {
+     "name": "employeur",
+     "value": "CASTINET ARNAUD & FILS",
+     "raw": "CASTINET ARNAUD & FILS",
+     "confidence": 0.95,
+     "bbox": [
+      0.12,
+      0.25,
+      0.64,
+      0.02
+     ]
+    },
+    {
+     "name": "medecin",
+     "value": "Dr Cléire FABRE",
+     "raw": "Dr Cléire FABRE",
+     "confidence": 1.0,
+     "bbox": [
+      0.07,
+      0.5,
+      0.21,
+      0.02
+     ]
+    },
+    {
+     "name": "medecin_rpps",
+     "value": "10848947697",
+     "raw": "10848947697",
+     "confidence": 1.0,
+     "bbox": [
+      0.14,
+      0.57,
+      0.16,
+      0.02
+     ]
+    },
+    {
+     "name": "mode_saisie",
+     "value": "imprime",
+     "raw": "Nom, prénom et dates tapés à la machine",
+     "confidence": 1.0,
+     "bbox": null
+    },
+    {
+     "name": "nir",
+     "value": "188096951630259",
+     "raw": "188096951630259",
+     "confidence": 0.95,
+     "bbox": [
+      0.14,
+      0.21,
+      0.41,
+      0.03
+     ]
+    },
+    {
+     "name": "nom",
+     "value": "BERTRAND",
+     "raw": "BERTRAND",
+     "confidence": 1.0,
+     "bbox": [
+      0.12,
+      0.17,
+      0.18,
+      0.02
+     ]
+    },
+    {
+     "name": "prenom",
+     "value": "LOUIS",
+     "raw": "LOUIS",
+     "confidence": 1.0,
+     "bbox": [
+      0.39,
+      0.17,
+      0.12,
+      0.02
+     ]
+    },
+    {
+     "name": "signature_medecin",
+     "value": "oui",
+     "raw": "signature manuscrite présente",
+     "confidence": 1.0,
+     "bbox": [
+      0.35,
+      0.55,
+      0.3,
+      0.06
+     ]
+    },
+    {
+     "name": "sorties",
+     "value": "non_autorisees",
+     "raw": "☒ non autorisées",
+     "confidence": 1.0,
+     "bbox": [
+      0.3,
+      0.39,
+      0.12,
+      0.02
+     ]
+    },
+    {
+     "name": "sorties_sans_restriction_a_partir",
+     "value": null,
+     "raw": null,
+     "confidence": 1.0,
+     "bbox": null
+    },
+    {
+     "name": "temps_partiel_therapeutique",
+     "value": "non",
+     "raw": "□ Reprise à temps partiel pour motif thérapeutique",
+     "confidence": 1.0,
+     "bbox": null
+    },
+    {
+     "name": "type_avis",
+     "value": "initial",
+     "raw": "☒ Initial",
+     "confidence": 1.0,
+     "bbox": [
+      0.16,
+      0.12,
+      0.08,
+      0.02
+     ]
+    }
+   ]
+  }
+ ]
+}
